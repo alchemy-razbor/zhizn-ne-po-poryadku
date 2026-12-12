@@ -2,7 +2,7 @@
   "bookId": "zhizn-ne-po-poryadku",
   "bookTitle": "Жизнь не по порядку",
   "bookAuthor": "Одри Ниффенеггер",
-  "totalDurationSec": 6058.87,
+  "totalDurationSec": 6058.49,
   "defaultQuestionDurationSec": 12,
   "chapters": [
     {
@@ -10,8 +10,8 @@
       "number": 0,
       "title": "Вступление. Об авторе и книге",
       "shortTitle": "Об авторе и книге",
-      "duration": 316.89,
-      "audio": "media/chapters/ch00.mp3",
+      "duration": 316.87,
+      "audio": "media/chapters/ch00.flac",
       "slides": [
         {
           "time": 0.0,
@@ -207,8 +207,8 @@
       "number": 1,
       "title": "Раздел 1. Пролог и «Последняя вечеринка»",
       "shortTitle": "Пролог и «Последняя вечеринка»",
-      "duration": 319.44,
-      "audio": "media/chapters/ch01.mp3",
+      "duration": 319.42,
+      "audio": "media/chapters/ch01.flac",
       "slides": [
         {
           "time": 0.0,
@@ -437,8 +437,8 @@
       "number": 2,
       "title": "Раздел 2. «Чёрный ящик» и выбор в шестнадцать лет",
       "shortTitle": "«Чёрный ящик» и выбор в шестнадцать лет",
-      "duration": 301.29,
-      "audio": "media/chapters/ch02.mp3",
+      "duration": 301.27,
+      "audio": "media/chapters/ch02.flac",
       "slides": [
         {
           "time": 0.0,
@@ -646,8 +646,8 @@
       "number": 3,
       "title": "Раздел 3. Жёлтый дом из сорок седьмого года",
       "shortTitle": "Жёлтый дом из сорок седьмого года",
-      "duration": 327.51,
-      "audio": "media/chapters/ch03.mp3",
+      "duration": 327.49,
+      "audio": "media/chapters/ch03.flac",
       "slides": [
         {
           "time": 0.0,
@@ -865,8 +865,8 @@
       "number": 4,
       "title": "Раздел 4. «Пандора» и границы будущего",
       "shortTitle": "«Пандора» и границы будущего",
-      "duration": 316.7,
-      "audio": "media/chapters/ch04.mp3",
+      "duration": 316.68,
+      "audio": "media/chapters/ch04.flac",
       "slides": [
         {
           "time": 0.0,
@@ -1084,8 +1084,8 @@
       "number": 5,
       "title": "Раздел 5. Прибытие Оливера и первая ложь",
       "shortTitle": "Прибытие Оливера и первая ложь",
-      "duration": 288.73,
-      "audio": "media/chapters/ch05.mp3",
+      "duration": 288.71,
+      "audio": "media/chapters/ch05.flac",
       "slides": [
         {
           "time": 0.0,
@@ -1288,8 +1288,8 @@
       "number": 6,
       "title": "Раздел 6. Хеймаркет (май две тысячи тридцать шестого): возвращение ненависти и гибель Гомеса",
       "shortTitle": "Хеймаркет (май две тысячи тридцать шестого): возвращение ненависти и гибель Гомеса",
-      "duration": 315.36,
-      "audio": "media/chapters/ch06.mp3",
+      "duration": 315.34,
+      "audio": "media/chapters/ch06.flac",
       "slides": [
         {
           "time": 0.0,
@@ -1502,8 +1502,8 @@
       "number": 7,
       "title": "Раздел 7. Клэр и Бек: «Муза в машине» и восемьдесят одна тысяча триста тридцать семь комнат",
       "shortTitle": "Клэр и Бек: «Муза в машине» и восемьдесят одна тысяча триста тридцать семь комнат",
-      "duration": 330.3,
-      "audio": "media/chapters/ch07.mp3",
+      "duration": 330.28,
+      "audio": "media/chapters/ch07.flac",
       "slides": [
         {
           "time": 0.0,
@@ -1699,8 +1699,8 @@
       "number": 8,
       "title": "Раздел 8. «Нечеловеческая музыка»: комната «Нигде» и первая ложь Айседоры",
       "shortTitle": "«Нечеловеческая музыка»: комната «Нигде» и первая ложь Айседоры",
-      "duration": 312.06,
-      "audio": "media/chapters/ch08.mp3",
+      "duration": 312.04,
+      "audio": "media/chapters/ch08.flac",
       "slides": [
         {
           "time": 0.0,
@@ -1908,8 +1908,8 @@
       "number": 9,
       "title": "Раздел 9. «Притча о попугаях» и открытая клетка",
       "shortTitle": "«Притча о попугаях» и открытая клетка",
-      "duration": 325.96,
-      "audio": "media/chapters/ch09.mp3",
+      "duration": 325.94,
+      "audio": "media/chapters/ch09.flac",
       "slides": [
         {
           "time": 0.0,
@@ -2122,8 +2122,8 @@
       "number": 10,
       "title": "Раздел 10. «Каденция»: последний вечер старой нормы, Затопленный отель и музыка двоих",
       "shortTitle": "«Каденция»: последний вечер старой нормы, Затопленный отель и музыка двоих",
-      "duration": 325.25,
-      "audio": "media/chapters/ch10.mp3",
+      "duration": 325.23,
+      "audio": "media/chapters/ch10.flac",
       "slides": [
         {
           "time": 0.0,
@@ -2329,8 +2329,8 @@
       "number": 11,
       "title": "Раздел 11. Сорокалетие Альбы: разрыв, снег у Жёлтого дома и триада",
       "shortTitle": "Сорокалетие Альбы: разрыв, снег у Жёлтого дома и триада",
-      "duration": 311.35,
-      "audio": "media/chapters/ch11.mp3",
+      "duration": 311.33,
+      "audio": "media/chapters/ch11.flac",
       "slides": [
         {
           "time": 0.0,
@@ -2558,8 +2558,8 @@
       "number": 12,
       "title": "Раздел 12. «Сумочка, полная дождя» и «Возвращение Любимицы»",
       "shortTitle": "«Сумочка, полная дождя» и «Возвращение Любимицы»",
-      "duration": 332.42,
-      "audio": "media/chapters/ch12.mp3",
+      "duration": 332.4,
+      "audio": "media/chapters/ch12.flac",
       "slides": [
         {
           "time": 0.0,
@@ -2772,8 +2772,8 @@
       "number": 13,
       "title": "Раздел 13. «День всех душ» и рождение Вольтарины",
       "shortTitle": "«День всех душ» и рождение Вольтарины",
-      "duration": 331.44,
-      "audio": "media/chapters/ch13.mp3",
+      "duration": 331.42,
+      "audio": "media/chapters/ch13.flac",
       "slides": [
         {
           "time": 0.0,
@@ -3002,8 +3002,8 @@
       "number": 14,
       "title": "Раздел 14. «Всегда снова» глазами Бек и озеро при полной луне",
       "shortTitle": "«Всегда снова» глазами Бек и озеро при полной луне",
-      "duration": 326.1,
-      "audio": "media/chapters/ch14.mp3",
+      "duration": 326.08,
+      "audio": "media/chapters/ch14.flac",
       "slides": [
         {
           "time": 0.0,
@@ -3216,8 +3216,8 @@
       "number": 15,
       "title": "Раздел 15. Мурмурация",
       "shortTitle": "Мурмурация",
-      "duration": 336.84,
-      "audio": "media/chapters/ch15.mp3",
+      "duration": 336.82,
+      "audio": "media/chapters/ch15.flac",
       "slides": [
         {
           "time": 0.0,
@@ -3451,8 +3451,8 @@
       "number": 16,
       "title": "Раздел 16. Долго и счастливо",
       "shortTitle": "Долго и счастливо",
-      "duration": 329.99,
-      "audio": "media/chapters/ch16.mp3",
+      "duration": 329.97,
+      "audio": "media/chapters/ch16.flac",
       "slides": [
         {
           "time": 0.0,
@@ -3670,8 +3670,8 @@
       "number": 17,
       "title": "Раздел 17. Исчезнувший мир",
       "shortTitle": "Исчезнувший мир",
-      "duration": 338.74,
-      "audio": "media/chapters/ch17.mp3",
+      "duration": 338.72,
+      "audio": "media/chapters/ch17.flac",
       "slides": [
         {
           "time": 0.0,
@@ -3910,8 +3910,8 @@
       "number": 18,
       "title": "Раздел 18. Послесловие и практика: как жить в мире не по порядку",
       "shortTitle": "Послесловие и практика: как жить в мире не по порядку",
-      "duration": 272.5,
-      "audio": "media/chapters/ch18.mp3",
+      "duration": 272.48,
+      "audio": "media/chapters/ch18.flac",
       "slides": [
         {
           "time": 0.0,
