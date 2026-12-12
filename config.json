@@ -1,0 +1,4103 @@
+{
+  "bookId": "zhizn-ne-po-poryadku",
+  "bookTitle": "Жизнь не по порядку",
+  "bookAuthor": "Одри Ниффенеггер",
+  "totalDurationSec": 6058.87,
+  "defaultQuestionDurationSec": 12,
+  "chapters": [
+    {
+      "id": "ch00",
+      "number": 0,
+      "title": "Вступление. Об авторе и книге",
+      "shortTitle": "Об авторе и книге",
+      "duration": 316.89,
+      "audio": "media/chapters/ch00.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch00_001.webp",
+          "title": "Письменный стол и раскрытая первая книга"
+        },
+        {
+          "time": 8.76,
+          "src": "media/slides/ch00_002.webp",
+          "title": "Генри в сумерках между эпохами"
+        },
+        {
+          "time": 17.4,
+          "src": "media/slides/ch00_003.webp",
+          "title": "Клэр в осеннем свете ожидания"
+        },
+        {
+          "time": 23.72,
+          "src": "media/slides/ch00_004.webp",
+          "title": "Стопки книг и свет читательской памяти"
+        },
+        {
+          "time": 28.13,
+          "src": "media/slides/ch00_005.webp",
+          "title": "Последняя страница с упрямой зацепкой"
+        },
+        {
+          "time": 34.38,
+          "src": "media/slides/ch00_006.webp",
+          "title": "Альба — второе поколение"
+        },
+        {
+          "time": 42.84,
+          "src": "media/slides/ch00_007.webp",
+          "title": "Тёплая надежда на приручённое время"
+        },
+        {
+          "time": 49.26,
+          "src": "media/slides/ch00_008.webp",
+          "title": "Двадцать лет спустя: перевёрнутые песочные часы"
+        },
+        {
+          "time": 60.7,
+          "src": "media/slides/ch00_009.webp",
+          "title": "Хрупкий свет посреди надвигающейся бури"
+        },
+        {
+          "time": 66.3,
+          "src": "media/slides/ch00_010.webp",
+          "title": "Человек на границе сломанного мира"
+        },
+        {
+          "time": 75.7,
+          "src": "media/slides/ch00_011.webp",
+          "title": "Ноябрьский стол и начало новой рукописи"
+        },
+        {
+          "time": 85.38,
+          "src": "media/slides/ch00_012.webp",
+          "title": "Жёлтый дом в роще клёнов и роз"
+        },
+        {
+          "time": 93.52,
+          "src": "media/slides/ch00_013.webp",
+          "title": "Четырнадцать лет тетрадей и смены времён года"
+        },
+        {
+          "time": 103.12,
+          "src": "media/slides/ch00_014.webp",
+          "title": "Незавершённая страница перед окном в город"
+        },
+        {
+          "time": 110.82,
+          "src": "media/slides/ch00_015.webp",
+          "title": "Тревожные улицы эпохи перемен"
+        },
+        {
+          "time": 120.52,
+          "src": "media/slides/ch00_016.webp",
+          "title": "Холодный свет серверных стоек"
+        },
+        {
+          "time": 127.1,
+          "src": "media/slides/ch00_017.webp",
+          "title": "Слияние двух миров в отражении окна"
+        },
+        {
+          "time": 131.56,
+          "src": "media/slides/ch00_018.webp",
+          "title": "Трое у истоков истории: Альба, Зак и Оливер"
+        },
+        {
+          "time": 144.0,
+          "src": "media/slides/ch00_019.webp",
+          "title": "История, переросшая любовный треугольник"
+        },
+        {
+          "time": 154.84,
+          "src": "media/slides/ch00_020.webp",
+          "title": "Жизнь не по порядку: рассыпанные мгновения"
+        },
+        {
+          "time": 169.66,
+          "src": "media/slides/ch00_021.webp",
+          "title": "Покой диких существ у тихого озера"
+        },
+        {
+          "time": 184.84,
+          "src": "media/slides/ch00_022.webp",
+          "title": "Личная любовь и горе первой книги"
+        },
+        {
+          "time": 189.62,
+          "src": "media/slides/ch00_023.webp",
+          "title": "Тревога, разлитая в воздухе эпохи"
+        },
+        {
+          "time": 197.84,
+          "src": "media/slides/ch00_024.webp",
+          "title": "Хрупкий временный покой заката"
+        },
+        {
+          "time": 202.4,
+          "src": "media/slides/ch00_025.webp",
+          "title": "Раскол мнений на два лагеря"
+        },
+        {
+          "time": 215.7,
+          "src": "media/slides/ch00_026.webp",
+          "title": "Лабиринт идей и временной петли"
+        },
+        {
+          "time": 231.62,
+          "src": "media/slides/ch00_027.webp",
+          "title": "Живой рукописный след против стерильного кода"
+        },
+        {
+          "time": 240.92,
+          "src": "media/slides/ch00_028.webp",
+          "title": "Буйный и щедрый сад полевых цветов"
+        },
+        {
+          "time": 249.64,
+          "src": "media/slides/ch00_029.webp",
+          "title": "Свет мастерской перед лицом бури"
+        },
+        {
+          "time": 261.5,
+          "src": "media/slides/ch00_030.webp",
+          "title": "Шесть голосов одной хроники"
+        },
+        {
+          "time": 265.76,
+          "src": "media/slides/ch00_031.webp",
+          "title": "Три горизонта будущего: 2065, 2082, 2098"
+        },
+        {
+          "time": 274.1,
+          "src": "media/slides/ch00_032.webp",
+          "title": "Три ветви человеческого перехода"
+        },
+        {
+          "time": 284.56,
+          "src": "media/slides/ch00_033.webp",
+          "title": "Неспешный вход в залы памяти"
+        },
+        {
+          "time": 293.76,
+          "src": "media/slides/ch00_034.webp",
+          "title": "Живое внимание, авторство и любовь"
+        },
+        {
+          "time": 301.94,
+          "src": "media/slides/ch00_035.webp",
+          "title": "Хрупкость живого и тишина серверов"
+        },
+        {
+          "time": 309.48,
+          "src": "media/slides/ch00_036.webp",
+          "title": "Пробуждение иного разума"
+        },
+        {
+          "time": 313.9,
+          "src": "media/slides/ch00_037.webp",
+          "title": "Открываем первую страницу"
+        }
+      ],
+      "questions": [],
+      "circles": []
+    },
+    {
+      "id": "ch01",
+      "number": 1,
+      "title": "Раздел 1. Пролог и «Последняя вечеринка»",
+      "shortTitle": "Пролог и «Последняя вечеринка»",
+      "duration": 319.44,
+      "audio": "media/chapters/ch01.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch01_001.webp",
+          "title": "Погасшая надежда первой страницы"
+        },
+        {
+          "time": 7.66,
+          "src": "media/slides/ch01_002.webp",
+          "title": "Спокойный голос взрослой Альбы"
+        },
+        {
+          "time": 15.98,
+          "src": "media/slides/ch01_003.webp",
+          "title": "Внезапный провал в чужое время"
+        },
+        {
+          "time": 26.52,
+          "src": "media/slides/ch01_004.webp",
+          "title": "Только память в пустом переулке"
+        },
+        {
+          "time": 29.8,
+          "src": "media/slides/ch01_005.webp",
+          "title": "Живой и смеющийся Генри в памяти времени"
+        },
+        {
+          "time": 40.0,
+          "src": "media/slides/ch01_006.webp",
+          "title": "Бережное молчание дочери"
+        },
+        {
+          "time": 50.22,
+          "src": "media/slides/ch01_007.webp",
+          "title": "Неумолимый закон времени"
+        },
+        {
+          "time": 60.12,
+          "src": "media/slides/ch01_008.webp",
+          "title": "Следы на снегу уже случившегося"
+        },
+        {
+          "time": 67.82,
+          "src": "media/slides/ch01_009.webp",
+          "title": "Зак в мшистом дворе дома"
+        },
+        {
+          "time": 74.14,
+          "src": "media/slides/ch01_010.webp",
+          "title": "Оливер в лунном свете ночи"
+        },
+        {
+          "time": 80.68,
+          "src": "media/slides/ch01_011.webp",
+          "title": "Скромная формула взрослой Альбы"
+        },
+        {
+          "time": 86.96,
+          "src": "media/slides/ch01_012.webp",
+          "title": "Круг 1: крушение иллюзии контроля"
+        },
+        {
+          "time": 97.9,
+          "src": "media/slides/ch01_013.webp",
+          "title": "Стойкость внутри неуправляемого"
+        },
+        {
+          "time": 109.3,
+          "src": "media/slides/ch01_014.webp",
+          "title": "Выбор точки опоры в хаосе"
+        },
+        {
+          "time": 117.36,
+          "src": "media/slides/ch01_015.webp",
+          "title": "26 декабря 2022 года: зимняя спальня"
+        },
+        {
+          "time": 125.58,
+          "src": "media/slides/ch01_016.webp",
+          "title": "Альба в оцепенении под одеялом"
+        },
+        {
+          "time": 132.92,
+          "src": "media/slides/ch01_017.webp",
+          "title": "Закрытый футляр скрипки Гварнери"
+        },
+        {
+          "time": 143.86,
+          "src": "media/slides/ch01_018.webp",
+          "title": "Паралич перед закрытым футляром"
+        },
+        {
+          "time": 153.32,
+          "src": "media/slides/ch01_019.webp",
+          "title": "Тень заранее известного будущего"
+        },
+        {
+          "time": 164.68,
+          "src": "media/slides/ch01_020.webp",
+          "title": "Обесточенная тишина комнаты"
+        },
+        {
+          "time": 170.2,
+          "src": "media/slides/ch01_021.webp",
+          "title": "Круг 2: ловушка гарантированного будущего"
+        },
+        {
+          "time": 182.06,
+          "src": "media/slides/ch01_022.webp",
+          "title": "Чужие ожидания и готовая траектория"
+        },
+        {
+          "time": 192.22,
+          "src": "media/slides/ch01_023.webp",
+          "title": "Остановившийся маятник желания"
+        },
+        {
+          "time": 202.24,
+          "src": "media/slides/ch01_024.webp",
+          "title": "Появление Нади Кендрик"
+        },
+        {
+          "time": 209.76,
+          "src": "media/slides/ch01_025.webp",
+          "title": "Заснеженный Чикаго под комендантским часом"
+        },
+        {
+          "time": 216.36,
+          "src": "media/slides/ch01_026.webp",
+          "title": "Преображение: серебряное платье и красные туфли"
+        },
+        {
+          "time": 226.58,
+          "src": "media/slides/ch01_027.webp",
+          "title": "Путь через метель к дому Ламонтов"
+        },
+        {
+          "time": 233.54,
+          "src": "media/slides/ch01_028.webp",
+          "title": "Тревожная прощальная вечеринка Ламонтов"
+        },
+        {
+          "time": 237.84,
+          "src": "media/slides/ch01_029.webp",
+          "title": "Джуниор Олсон на диване"
+        },
+        {
+          "time": 246.96,
+          "src": "media/slides/ch01_030.webp",
+          "title": "Опасный маскарад и скрытая ловушка"
+        },
+        {
+          "time": 251.96,
+          "src": "media/slides/ch01_031.webp",
+          "title": "Первая встреча Альбы и Зака"
+        },
+        {
+          "time": 262.84,
+          "src": "media/slides/ch01_032.webp",
+          "title": "Исповедь Зака о сожжённом романе"
+        },
+        {
+          "time": 272.38,
+          "src": "media/slides/ch01_033.webp",
+          "title": "«Рукописи не горят» — протянутая нить"
+        },
+        {
+          "time": 282.14,
+          "src": "media/slides/ch01_034.webp",
+          "title": "Три Альбы одной ночи"
+        },
+        {
+          "time": 288.98,
+          "src": "media/slides/ch01_035.webp",
+          "title": "Пророчество о татуировке Зака"
+        },
+        {
+          "time": 295.08,
+          "src": "media/slides/ch01_036.webp",
+          "title": "Экран камер в подвальном убежище"
+        },
+        {
+          "time": 304.68,
+          "src": "media/slides/ch01_037.webp",
+          "title": "Лицо Нади в холодном свете экрана"
+        },
+        {
+          "time": 312.66,
+          "src": "media/slides/ch01_038.webp",
+          "title": "Шесть утра: снятие комендантского часа"
+        },
+        {
+          "time": 315.1,
+          "src": "media/slides/ch01_039.webp",
+          "title": "Побег на старом чёрном автомобиле"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c01_ch01_0",
+          "shortsCode": "Круг 1",
+          "time": 87.16,
+          "question": "Что держит личность, когда рушится надежда на контроль над собственной «поломкой»?",
+          "anchor": "Остановимся здесь. Первая книга оставляла надежду, что следующее поколение, выросшее",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c02_ch01_1",
+          "shortsCode": "Круг 2",
+          "time": 170.4,
+          "question": "Почему 21-летняя Альба не может прикоснуться к скрипке Гварнери — что происходит с человеком, когда ему заранее «подтвердили» его будущее?",
+          "anchor": "Казалось бы, знать наверняка, что ты станешь прекрасным музыкантом —",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    },
+    {
+      "id": "ch02",
+      "number": 2,
+      "title": "Раздел 2. «Чёрный ящик» и выбор в шестнадцать лет",
+      "shortTitle": "«Чёрный ящик» и выбор в шестнадцать лет",
+      "duration": 301.29,
+      "audio": "media/chapters/ch02.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch02_001.webp",
+          "title": "Мгновенная расплата зимнего Чикаго"
+        },
+        {
+          "time": 5.36,
+          "src": "media/slides/ch02_002.webp",
+          "title": "Исчезновение Нади в подполье"
+        },
+        {
+          "time": 15.0,
+          "src": "media/slides/ch02_003.webp",
+          "title": "Тени преследования в пустых кварталах"
+        },
+        {
+          "time": 20.8,
+          "src": "media/slides/ch02_004.webp",
+          "title": "Новогодняя ночь в заброшенном кинотеатре"
+        },
+        {
+          "time": 31.88,
+          "src": "media/slides/ch02_005.webp",
+          "title": "Горящий автомобиль Зака в ночи"
+        },
+        {
+          "time": 35.42,
+          "src": "media/slides/ch02_006.webp",
+          "title": "Утраченная память прежнего дома"
+        },
+        {
+          "time": 42.96,
+          "src": "media/slides/ch02_007.webp",
+          "title": "Внезапное падение на ледяной бетон переулка"
+        },
+        {
+          "time": 58.48,
+          "src": "media/slides/ch02_008.webp",
+          "title": "Пальто Зака на плечах Альбы"
+        },
+        {
+          "time": 64.58,
+          "src": "media/slides/ch02_009.webp",
+          "title": "Тёплое живое гнездо Гомолински"
+        },
+        {
+          "time": 77.1,
+          "src": "media/slides/ch02_010.webp",
+          "title": "Гомес в розовом фартуке с хот-догами"
+        },
+        {
+          "time": 82.64,
+          "src": "media/slides/ch02_011.webp",
+          "title": "«Я дарю тебе семью»"
+        },
+        {
+          "time": 87.84,
+          "src": "media/slides/ch02_012.webp",
+          "title": "Исчезновение Альбы на линолеуме кухни"
+        },
+        {
+          "time": 94.06,
+          "src": "media/slides/ch02_013.webp",
+          "title": "Ночной виски на кухне Гомолински"
+        },
+        {
+          "time": 103.52,
+          "src": "media/slides/ch02_014.webp",
+          "title": "Будущее как «чёрный ящик»"
+        },
+        {
+          "time": 112.04,
+          "src": "media/slides/ch02_015.webp",
+          "title": "Захлопнутое знание о времени"
+        },
+        {
+          "time": 119.04,
+          "src": "media/slides/ch02_016.webp",
+          "title": "Собственный «чёрный ящик» Альбы"
+        },
+        {
+          "time": 125.98,
+          "src": "media/slides/ch02_017.webp",
+          "title": "Сентябрьское солнце на кладбище Роузхилл"
+        },
+        {
+          "time": 132.78,
+          "src": "media/slides/ch02_018.webp",
+          "title": "Прогулка Альбы и юной Люсинды с мороженым"
+        },
+        {
+          "time": 139.26,
+          "src": "media/slides/ch02_019.webp",
+          "title": "«Мы её очень любим» — обещание дикого леса"
+        },
+        {
+          "time": 147.66,
+          "src": "media/slides/ch02_020.webp",
+          "title": "Первомай 2024 года в доме Гомолински"
+        },
+        {
+          "time": 153.08,
+          "src": "media/slides/ch02_021.webp",
+          "title": "Спор из-за старого списка катастроф"
+        },
+        {
+          "time": 162.76,
+          "src": "media/slides/ch02_022.webp",
+          "title": "Зак уходит от криков на улицу"
+        },
+        {
+          "time": 169.76,
+          "src": "media/slides/ch02_023.webp",
+          "title": "Тихий разговор у машины в сумерках"
+        },
+        {
+          "time": 175.4,
+          "src": "media/slides/ch02_024.webp",
+          "title": "Признание Зака о желании иметь детей"
+        },
+        {
+          "time": 181.6,
+          "src": "media/slides/ch02_025.webp",
+          "title": "Замерший Гомес перед трудной правдой"
+        },
+        {
+          "time": 186.66,
+          "src": "media/slides/ch02_026.webp",
+          "title": "Мечта о новом шаге эволюции"
+        },
+        {
+          "time": 192.34,
+          "src": "media/slides/ch02_027.webp",
+          "title": "Тяжёлая цена материнства Клэр"
+        },
+        {
+          "time": 202.9,
+          "src": "media/slides/ch02_028.webp",
+          "title": "Необратимое решение в шестнадцать лет"
+        },
+        {
+          "time": 214.94,
+          "src": "media/slides/ch02_029.webp",
+          "title": "Ледяная пустота в глазах Зака"
+        },
+        {
+          "time": 225.0,
+          "src": "media/slides/ch02_030.webp",
+          "title": "«Она должна была сказать мне сама»"
+        },
+        {
+          "time": 232.9,
+          "src": "media/slides/ch02_031.webp",
+          "title": "Ночные слёзы Альбы в узкой комнате"
+        },
+        {
+          "time": 242.22,
+          "src": "media/slides/ch02_032.webp",
+          "title": "Страх исчезнуть и страх быть брошенной"
+        },
+        {
+          "time": 251.76,
+          "src": "media/slides/ch02_033.webp",
+          "title": "«Но теперь здесь ты»"
+        },
+        {
+          "time": 258.22,
+          "src": "media/slides/ch02_034.webp",
+          "title": "«Это меняет всё»"
+        },
+        {
+          "time": 264.5,
+          "src": "media/slides/ch02_035.webp",
+          "title": "Круг 4: закрытая биологическая ветвь"
+        },
+        {
+          "time": 278.16,
+          "src": "media/slides/ch02_036.webp",
+          "title": "Ответственность или унаследованный страх"
+        },
+        {
+          "time": 287.22,
+          "src": "media/slides/ch02_037.webp",
+          "title": "Цена несказанной правды в любви"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c04_ch02_0",
+          "shortsCode": "Круг 4",
+          "time": 264.7,
+          "question": "Почему Альба в 16 лет делает перевязку труб — отказ от «нового вида» Кендрика или зрелое право не передавать боль дальше?",
+          "anchor": "Вспомните, какой огромной казалась мечта доктора Кендрика о «новом виде»",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    },
+    {
+      "id": "ch03",
+      "number": 3,
+      "title": "Раздел 3. Жёлтый дом из сорок седьмого года",
+      "shortTitle": "Жёлтый дом из сорок седьмого года",
+      "duration": 327.51,
+      "audio": "media/chapters/ch03.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch03_001.webp",
+          "title": "Старые якоря Генри: бег и библиотека"
+        },
+        {
+          "time": 7.58,
+          "src": "media/slides/ch03_002.webp",
+          "title": "Две опоры Альбы: внутренняя и внешняя"
+        },
+        {
+          "time": 17.88,
+          "src": "media/slides/ch03_003.webp",
+          "title": "Клочок бумаги у завещания отца"
+        },
+        {
+          "time": 23.26,
+          "src": "media/slides/ch03_004.webp",
+          "title": "Встреча 43-летнего Генри и 40-летней Альбы"
+        },
+        {
+          "time": 33.08,
+          "src": "media/slides/ch03_005.webp",
+          "title": "Просьба об адресе на Белл-Плейн-авеню"
+        },
+        {
+          "time": 42.9,
+          "src": "media/slides/ch03_006.webp",
+          "title": "Жёлтый дом под эстакадой поезда"
+        },
+        {
+          "time": 50.18,
+          "src": "media/slides/ch03_007.webp",
+          "title": "Купчая из тысяча девятьсот сорок седьмого года"
+        },
+        {
+          "time": 67.38,
+          "src": "media/slides/ch03_008.webp",
+          "title": "Морозное утро 27 февраля 2007 года"
+        },
+        {
+          "time": 75.72,
+          "src": "media/slides/ch03_009.webp",
+          "title": "Незапертая дверь в тишину старого дома"
+        },
+        {
+          "time": 81.76,
+          "src": "media/slides/ch03_010.webp",
+          "title": "Хромированная кухня и торт приветствия"
+        },
+        {
+          "time": 92.82,
+          "src": "media/slides/ch03_011.webp",
+          "title": "Пятилетняя Альба перед загадочным тортом"
+        },
+        {
+          "time": 100.14,
+          "src": "media/slides/ch03_012.webp",
+          "title": "Будущее эхо Брамса в соседней комнате"
+        },
+        {
+          "time": 110.22,
+          "src": "media/slides/ch03_013.webp",
+          "title": "Гостиная сороковых годов и бархатный диван"
+        },
+        {
+          "time": 118.6,
+          "src": "media/slides/ch03_014.webp",
+          "title": "Череп барсука и рояль «Бёзендорфер»"
+        },
+        {
+          "time": 128.54,
+          "src": "media/slides/ch03_015.webp",
+          "title": "Шкаф с чужими выглаженными рубашками"
+        },
+        {
+          "time": 141.98,
+          "src": "media/slides/ch03_016.webp",
+          "title": "Фиолетовый гардероб и Другой Тедди"
+        },
+        {
+          "time": 152.22,
+          "src": "media/slides/ch03_017.webp",
+          "title": "Другой Тедди — портал спасения"
+        },
+        {
+          "time": 160.58,
+          "src": "media/slides/ch03_018.webp",
+          "title": "Тёплый коврик вместо ледяного переулка"
+        },
+        {
+          "time": 167.6,
+          "src": "media/slides/ch03_019.webp",
+          "title": "Музыкальная спальня и нотные тетради"
+        },
+        {
+          "time": 176.12,
+          "src": "media/slides/ch03_020.webp",
+          "title": "«Там держат всех монстров»"
+        },
+        {
+          "time": 186.12,
+          "src": "media/slides/ch03_021.webp",
+          "title": "Записка Клэр на столе рядом с тортом"
+        },
+        {
+          "time": 193.44,
+          "src": "media/slides/ch03_022.webp",
+          "title": "Малиновые варежки и меховые перчатки"
+        },
+        {
+          "time": 204.76,
+          "src": "media/slides/ch03_023.webp",
+          "title": "Жёлтый дом в 2034: клёны и дикие розы"
+        },
+        {
+          "time": 217.34,
+          "src": "media/slides/ch03_024.webp",
+          "title": "Тридцатидвухлетняя Альба в доме-календаре"
+        },
+        {
+          "time": 222.64,
+          "src": "media/slides/ch03_025.webp",
+          "title": "Приметы эпох: телевизор и список на холодильнике"
+        },
+        {
+          "time": 233.1,
+          "src": "media/slides/ch03_026.webp",
+          "title": "Место между местами"
+        },
+        {
+          "time": 244.62,
+          "src": "media/slides/ch03_027.webp",
+          "title": "Мост сквозь десятилетия"
+        },
+        {
+          "time": 250.04,
+          "src": "media/slides/ch03_028.webp",
+          "title": "Внутренний щит: скрипка в руках Альбы"
+        },
+        {
+          "time": 260.98,
+          "src": "media/slides/ch03_029.webp",
+          "title": "Экзоскелет музыки в настоящем моменте"
+        },
+        {
+          "time": 269.06,
+          "src": "media/slides/ch03_030.webp",
+          "title": "Существо настоящего"
+        },
+        {
+          "time": 272.74,
+          "src": "media/slides/ch03_031.webp",
+          "title": "Тёплый приют против уязвимости"
+        },
+        {
+          "time": 281.32,
+          "src": "media/slides/ch03_032.webp",
+          "title": "Тень финансовой петли времени"
+        },
+        {
+          "time": 289.88,
+          "src": "media/slides/ch03_033.webp",
+          "title": "Обычные люди за стенами убежища"
+        },
+        {
+          "time": 294.02,
+          "src": "media/slides/ch03_034.webp",
+          "title": "Круг 3: инфраструктура нормы"
+        },
+        {
+          "time": 302.36,
+          "src": "media/slides/ch03_035.webp",
+          "title": "Дом, протянутый сквозь десятилетия"
+        },
+        {
+          "time": 306.1,
+          "src": "media/slides/ch03_036.webp",
+          "title": "Сравнение двух систем опоры"
+        },
+        {
+          "time": 310.4,
+          "src": "media/slides/ch03_037.webp",
+          "title": "Грань между защитой и отгороженностью"
+        },
+        {
+          "time": 316.72,
+          "src": "media/slides/ch03_038.webp",
+          "title": "За стеклом от реальной боли мира"
+        },
+        {
+          "time": 321.7,
+          "src": "media/slides/ch03_039.webp",
+          "title": "Финал раздела: свет в окне Жёлтого дома"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c03_ch03_0",
+          "shortsCode": "Круг 3",
+          "time": 294.22,
+          "question": "Зачем Альбе Жёлтый дом с 1947 года и музыка как «экзоскелет» — как выстроить инфраструктуру нормы вокруг того, чем ты всё равно не управляешь?",
+          "anchor": "Посмотрите, как тонко устроена эта инфраструктура нормы: внутри — музыка,",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    },
+    {
+      "id": "ch04",
+      "number": 4,
+      "title": "Раздел 4. «Пандора» и границы будущего",
+      "shortTitle": "«Пандора» и границы будущего",
+      "duration": 316.7,
+      "audio": "media/chapters/ch04.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch04_001.webp",
+          "title": "Двойной заслон над будущим"
+        },
+        {
+          "time": 8.34,
+          "src": "media/slides/ch04_002.webp",
+          "title": "Рассказ Гомеса об исчезнувшем ролике"
+        },
+        {
+          "time": 15.72,
+          "src": "media/slides/ch04_003.webp",
+          "title": "Силуэт, растаявший у библиотеки"
+        },
+        {
+          "time": 22.44,
+          "src": "media/slides/ch04_004.webp",
+          "title": "Вычищенное видео и чёрный экран"
+        },
+        {
+          "time": 34.9,
+          "src": "media/slides/ch04_005.webp",
+          "title": "Второй заслон — бережное молчание Альбы"
+        },
+        {
+          "time": 40.28,
+          "src": "media/slides/ch04_006.webp",
+          "title": "Жёсткий отказ Альбы Гомесу"
+        },
+        {
+          "time": 55.22,
+          "src": "media/slides/ch04_007.webp",
+          "title": "Страх паралича от знания финала"
+        },
+        {
+          "time": 61.64,
+          "src": "media/slides/ch04_008.webp",
+          "title": "Ночь выборов 5 ноября 2024 года"
+        },
+        {
+          "time": 73.14,
+          "src": "media/slides/ch04_009.webp",
+          "title": "Слёзы Альбы в объятиях Зака на пороге"
+        },
+        {
+          "time": 79.78,
+          "src": "media/slides/ch04_010.webp",
+          "title": "Рассвет 6 ноября: стальной взгляд Зака"
+        },
+        {
+          "time": 85.1,
+          "src": "media/slides/ch04_011.webp",
+          "title": "«Нисколько. Не хочу чувствовать раскаяние заранее»"
+        },
+        {
+          "time": 94.56,
+          "src": "media/slides/ch04_012.webp",
+          "title": "Список дат при свете настольной лампы"
+        },
+        {
+          "time": 103.3,
+          "src": "media/slides/ch04_013.webp",
+          "title": "Горящий листок в кухонной раковине"
+        },
+        {
+          "time": 107.98,
+          "src": "media/slides/ch04_014.webp",
+          "title": "День чистого света: август 2025 года"
+        },
+        {
+          "time": 114.4,
+          "src": "media/slides/ch04_015.webp",
+          "title": "Свадьба в маленьком чикагском джаз-баре"
+        },
+        {
+          "time": 131.42,
+          "src": "media/slides/ch04_016.webp",
+          "title": "Гости в масках и тёплый свет джаза"
+        },
+        {
+          "time": 137.26,
+          "src": "media/slides/ch04_017.webp",
+          "title": "Невеста в платье цвета теней на воде"
+        },
+        {
+          "time": 145.96,
+          "src": "media/slides/ch04_018.webp",
+          "title": "Через порог кирпичного дома"
+        },
+        {
+          "time": 154.84,
+          "src": "media/slides/ch04_019.webp",
+          "title": "Татуировка на мшистом заднем дворе"
+        },
+        {
+          "time": 167.34,
+          "src": "media/slides/ch04_020.webp",
+          "title": "Полночь перед Днём благодарения"
+        },
+        {
+          "time": 179.18,
+          "src": "media/slides/ch04_021.webp",
+          "title": "Острые скулы и стёртый лак на ногтях"
+        },
+        {
+          "time": 189.36,
+          "src": "media/slides/ch04_022.webp",
+          "title": "Две недели под бесконечными дождями будущего"
+        },
+        {
+          "time": 198.68,
+          "src": "media/slides/ch04_023.webp",
+          "title": "Праздник в доме Клэр и Бек"
+        },
+        {
+          "time": 204.02,
+          "src": "media/slides/ch04_024.webp",
+          "title": "Люсинда у бронированной двери подвала"
+        },
+        {
+          "time": 211.52,
+          "src": "media/slides/ch04_025.webp",
+          "title": "«Привет, подруга!» — спуск к серверам"
+        },
+        {
+          "time": 215.34,
+          "src": "media/slides/ch04_026.webp",
+          "title": "Леденящий ответ Бек: «Не кто, а что»"
+        },
+        {
+          "time": 222.66,
+          "src": "media/slides/ch04_027.webp",
+          "title": "Тайный проект искусственного интеллекта"
+        },
+        {
+          "time": 226.42,
+          "src": "media/slides/ch04_028.webp",
+          "title": "Разговор с Каралорой у поленницы"
+        },
+        {
+          "time": 238.94,
+          "src": "media/slides/ch04_029.webp",
+          "title": "«Альба в основном лжёт умолчанием»"
+        },
+        {
+          "time": 245.44,
+          "src": "media/slides/ch04_030.webp",
+          "title": "Ссора в машине под проливным дождём"
+        },
+        {
+          "time": 250.54,
+          "src": "media/slides/ch04_031.webp",
+          "title": "Любопытство как ящик Пандоры"
+        },
+        {
+          "time": 258.2,
+          "src": "media/slides/ch04_032.webp",
+          "title": "Искажённые нити близких судеб"
+        },
+        {
+          "time": 265.04,
+          "src": "media/slides/ch04_033.webp",
+          "title": "Любовный карантин тайн"
+        },
+        {
+          "time": 272.9,
+          "src": "media/slides/ch04_034.webp",
+          "title": "Страх сделать беду неизбежной"
+        },
+        {
+          "time": 280.84,
+          "src": "media/slides/ch04_035.webp",
+          "title": "Круг 5: государственная цензура и любовный карантин"
+        },
+        {
+          "time": 292.8,
+          "src": "media/slides/ch04_036.webp",
+          "title": "Тонкая грань между защитой и контролем"
+        },
+        {
+          "time": 297.16,
+          "src": "media/slides/ch04_037.webp",
+          "title": "Право на неведение или право на выбор"
+        },
+        {
+          "time": 305.86,
+          "src": "media/slides/ch04_038.webp",
+          "title": "Забота как мягкая форма власти"
+        },
+        {
+          "time": 312.1,
+          "src": "media/slides/ch04_039.webp",
+          "title": "Финал раздела: дождь на стекле"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c05_ch04_0",
+          "shortsCode": "Круг 5",
+          "time": 281.04,
+          "question": "«Я буду звать тебя Пандорой»: где проходит граница между защитой чужой свободы воли и узурпацией права решать, что близким нельзя знать?",
+          "anchor": "Государство стирает видео, чтобы удержать мир в «чёрном ящике». Альба",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    },
+    {
+      "id": "ch05",
+      "number": 5,
+      "title": "Раздел 5. Прибытие Оливера и первая ложь",
+      "shortTitle": "Прибытие Оливера и первая ложь",
+      "duration": 288.73,
+      "audio": "media/chapters/ch05.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch05_001.webp",
+          "title": "Дождь у Лирической оперы (1964)"
+        },
+        {
+          "time": 11.88,
+          "src": "media/slides/ch05_002.webp",
+          "title": "Силуэт бегущего сквозь ливень"
+        },
+        {
+          "time": 18.46,
+          "src": "media/slides/ch05_003.webp",
+          "title": "Незнакомец в такси"
+        },
+        {
+          "time": 27.42,
+          "src": "media/slides/ch05_004.webp",
+          "title": "Путь к Жёлтому дому"
+        },
+        {
+          "time": 32.52,
+          "src": "media/slides/ch05_005.webp",
+          "title": "Вещи из дальней спальни"
+        },
+        {
+          "time": 43.26,
+          "src": "media/slides/ch05_006.webp",
+          "title": "Первый поцелуй в гостиной"
+        },
+        {
+          "time": 49.96,
+          "src": "media/slides/ch05_007.webp",
+          "title": "Растерянное узнавание"
+        },
+        {
+          "time": 54.54,
+          "src": "media/slides/ch05_008.webp",
+          "title": "Портрет Оливера Торнтона-Яна"
+        },
+        {
+          "time": 63.72,
+          "src": "media/slides/ch05_009.webp",
+          "title": "Лондон 2044: шёпот на мандаринском"
+        },
+        {
+          "time": 76.66,
+          "src": "media/slides/ch05_010.webp",
+          "title": "«Океан» Шопена на рояле"
+        },
+        {
+          "time": 81.96,
+          "src": "media/slides/ch05_011.webp",
+          "title": "Ответ на скрипке Гварнери"
+        },
+        {
+          "time": 88.84,
+          "src": "media/slides/ch05_012.webp",
+          "title": "Пространство тайны"
+        },
+        {
+          "time": 92.64,
+          "src": "media/slides/ch05_013.webp",
+          "title": "Ночной звонок в мае 1999-го"
+        },
+        {
+          "time": 100.1,
+          "src": "media/slides/ch05_014.webp",
+          "title": "Промокший Ян Цин на пороге"
+        },
+        {
+          "time": 105.16,
+          "src": "media/slides/ch05_015.webp",
+          "title": "Спальня как гнездо сквозь время"
+        },
+        {
+          "time": 118.28,
+          "src": "media/slides/ch05_016.webp",
+          "title": "Аналоговый мир без экранов"
+        },
+        {
+          "time": 129.3,
+          "src": "media/slides/ch05_017.webp",
+          "title": "Утренний свет и апельсиновый сок"
+        },
+        {
+          "time": 137.62,
+          "src": "media/slides/ch05_018.webp",
+          "title": "«Я бы надеялся»"
+        },
+        {
+          "time": 141.72,
+          "src": "media/slides/ch05_019.webp",
+          "title": "Ведущий: одиночество сквозь время"
+        },
+        {
+          "time": 153.44,
+          "src": "media/slides/ch05_020.webp",
+          "title": "Ведущий: первая трещина"
+        },
+        {
+          "time": 161.1,
+          "src": "media/slides/ch05_021.webp",
+          "title": "Снежный рассвет 28 декабря 2025"
+        },
+        {
+          "time": 171.18,
+          "src": "media/slides/ch05_022.webp",
+          "title": "Запах сигаретного дыма"
+        },
+        {
+          "time": 175.76,
+          "src": "media/slides/ch05_023.webp",
+          "title": "Тишина в горячей ванне"
+        },
+        {
+          "time": 184.56,
+          "src": "media/slides/ch05_024.webp",
+          "title": "Первая ложь ради себя"
+        },
+        {
+          "time": 193.04,
+          "src": "media/slides/ch05_025.webp",
+          "title": "Гренки и красные кардиналы за окном"
+        },
+        {
+          "time": 200.1,
+          "src": "media/slides/ch05_026.webp",
+          "title": "Слишком поздно для правды"
+        },
+        {
+          "time": 205.84,
+          "src": "media/slides/ch05_027.webp",
+          "title": "Два календаря одной жизни"
+        },
+        {
+          "time": 215.12,
+          "src": "media/slides/ch05_028.webp",
+          "title": "Хэллоуин: взгляд из тени крыльца"
+        },
+        {
+          "time": 223.38,
+          "src": "media/slides/ch05_029.webp",
+          "title": "Тёплый дом напротив"
+        },
+        {
+          "time": 228.98,
+          "src": "media/slides/ch05_030.webp",
+          "title": "«Секрет — я, не он»"
+        },
+        {
+          "time": 236.84,
+          "src": "media/slides/ch05_031.webp",
+          "title": "Встреча в баре «Пустая бутылка»"
+        },
+        {
+          "time": 247.64,
+          "src": "media/slides/ch05_032.webp",
+          "title": "Рукопожатие двух мужей"
+        },
+        {
+          "time": 255.44,
+          "src": "media/slides/ch05_033.webp",
+          "title": "Ведущий: вопрос шестого круга"
+        },
+        {
+          "time": 265.04,
+          "src": "media/slides/ch05_034.webp",
+          "title": "Ведущий: тень тайного сближения"
+        },
+        {
+          "time": 271.78,
+          "src": "media/slides/ch05_035.webp",
+          "title": "Ведущий: две природы лжи"
+        },
+        {
+          "time": 279.6,
+          "src": "media/slides/ch05_036.webp",
+          "title": "Ведущий: две несовместимые реальности"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c06_ch05_0",
+          "shortsCode": "Круг 6",
+          "time": 255.64,
+          "question": "Почему, встретив второго путешественника (Оливера), Альба начинает врать Заку «ради собственной защиты» — и можно ли честно жить одновременно в двух временах?",
+          "anchor": "Здесь рождается вопрос шестого круга. Почему встреча с единственным существом",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    },
+    {
+      "id": "ch06",
+      "number": 6,
+      "title": "Раздел 6. Хеймаркет (май две тысячи тридцать шестого): возвращение ненависти и гибель Гомеса",
+      "shortTitle": "Хеймаркет (май две тысячи тридцать шестого): возвращение ненависти и гибель Гомеса",
+      "duration": 315.36,
+      "audio": "media/chapters/ch06.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch06_001.webp",
+          "title": "Реки революции и история"
+        },
+        {
+          "time": 13.96,
+          "src": "media/slides/ch06_002.webp",
+          "title": "4 мая 2036: хмурое небо Чикаго"
+        },
+        {
+          "time": 22.82,
+          "src": "media/slides/ch06_003.webp",
+          "title": "Утренний звонок Гомеса"
+        },
+        {
+          "time": 35.34,
+          "src": "media/slides/ch06_004.webp",
+          "title": "Дурное предчувствие Альбы"
+        },
+        {
+          "time": 42.1,
+          "src": "media/slides/ch06_005.webp",
+          "title": "Бронежилеты в офисе округа"
+        },
+        {
+          "time": 47.06,
+          "src": "media/slides/ch06_006.webp",
+          "title": "Последнее интервью Гомеса"
+        },
+        {
+          "time": 55.56,
+          "src": "media/slides/ch06_007.webp",
+          "title": "Эпитафия о насилии"
+        },
+        {
+          "time": 67.4,
+          "src": "media/slides/ch06_008.webp",
+          "title": "Пустой постамент на Хеймаркет"
+        },
+        {
+          "time": 82.22,
+          "src": "media/slides/ch06_009.webp",
+          "title": "Напряжённые островки толпы"
+        },
+        {
+          "time": 89.94,
+          "src": "media/slides/ch06_010.webp",
+          "title": "Бинокль через дорогу"
+        },
+        {
+          "time": 100.22,
+          "src": "media/slides/ch06_011.webp",
+          "title": "Пятёрка в окулярах бинокля"
+        },
+        {
+          "time": 108.56,
+          "src": "media/slides/ch06_012.webp",
+          "title": "Память о зиме 2022 года"
+        },
+        {
+          "time": 120.22,
+          "src": "media/slides/ch06_013.webp",
+          "title": "Мгновенное облегчение и ледяной ужас"
+        },
+        {
+          "time": 131.3,
+          "src": "media/slides/ch06_014.webp",
+          "title": "Взгляд через улицу"
+        },
+        {
+          "time": 135.54,
+          "src": "media/slides/ch06_015.webp",
+          "title": "Умоляющие уйти"
+        },
+        {
+          "time": 140.24,
+          "src": "media/slides/ch06_016.webp",
+          "title": "Роковая секунда промедления"
+        },
+        {
+          "time": 143.9,
+          "src": "media/slides/ch06_017.webp",
+          "title": "Фаза 1: появление вооружённого дрона"
+        },
+        {
+          "time": 148.14,
+          "src": "media/slides/ch06_018.webp",
+          "title": "Фаза 2: огонь по площади"
+        },
+        {
+          "time": 151.36,
+          "src": "media/slides/ch06_019.webp",
+          "title": "Фаза 3: падение Гомеса"
+        },
+        {
+          "time": 156.92,
+          "src": "media/slides/ch06_020.webp",
+          "title": "Фаза 4: исчезновение Альбы"
+        },
+        {
+          "time": 160.8,
+          "src": "media/slides/ch06_021.webp",
+          "title": "Фаза 5: рывок под внедорожник"
+        },
+        {
+          "time": 168.84,
+          "src": "media/slides/ch06_022.webp",
+          "title": "Лицо спасителя под машиной"
+        },
+        {
+          "time": 181.1,
+          "src": "media/slides/ch06_023.webp",
+          "title": "Падение подбитого дрона"
+        },
+        {
+          "time": 192.32,
+          "src": "media/slides/ch06_024.webp",
+          "title": "Шарисс над умирающим Гомесом"
+        },
+        {
+          "time": 196.62,
+          "src": "media/slides/ch06_025.webp",
+          "title": "Каралора перевязывает рану"
+        },
+        {
+          "time": 201.68,
+          "src": "media/slides/ch06_026.webp",
+          "title": "Погоня в переулке"
+        },
+        {
+          "time": 207.86,
+          "src": "media/slides/ch06_027.webp",
+          "title": "«Я не знала» в переулке"
+        },
+        {
+          "time": 220.3,
+          "src": "media/slides/ch06_028.webp",
+          "title": "Июнь после похорон: Шарисс на костылях"
+        },
+        {
+          "time": 229.3,
+          "src": "media/slides/ch06_029.webp",
+          "title": "Звонок отцу в пустой квартире"
+        },
+        {
+          "time": 237.7,
+          "src": "media/slides/ch06_030.webp",
+          "title": "Час разговора о пустяках"
+        },
+        {
+          "time": 245.3,
+          "src": "media/slides/ch06_031.webp",
+          "title": "Призрак в тёмном зеркале"
+        },
+        {
+          "time": 256.42,
+          "src": "media/slides/ch06_032.webp",
+          "title": "Начало прощания"
+        },
+        {
+          "time": 260.78,
+          "src": "media/slides/ch06_033.webp",
+          "title": "Ведущий: нерв романа и военное положение"
+        },
+        {
+          "time": 271.56,
+          "src": "media/slides/ch06_034.webp",
+          "title": "Ведущий: площадь и защищённый дом"
+        },
+        {
+          "time": 282.42,
+          "src": "media/slides/ch06_035.webp",
+          "title": "Ведущий: вопрос пятнадцатого круга"
+        },
+        {
+          "time": 292.44,
+          "src": "media/slides/ch06_036.webp",
+          "title": "Ведущий: возвращение старой ненависти"
+        },
+        {
+          "time": 299.48,
+          "src": "media/slides/ch06_037.webp",
+          "title": "Ведущий: что удерживает человечность"
+        },
+        {
+          "time": 303.98,
+          "src": "media/slides/ch06_038.webp",
+          "title": "Ведущий: площадь или музыка и память"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c15_ch06_0",
+          "shortsCode": "Круг 15",
+          "time": 260.98,
+          "question": "Хеймаркет и бегство Нади против «Жёлтого дома»: имеет ли художник право на защищённое убежище, когда за окном военное положение и гибнут друзья?",
+          "anchor": "Гибель Гомеса обнажает один из самых острых нервов всего романа.",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    },
+    {
+      "id": "ch07",
+      "number": 7,
+      "title": "Раздел 7. Клэр и Бек: «Муза в машине» и восемьдесят одна тысяча триста тридцать семь комнат",
+      "shortTitle": "Клэр и Бек: «Муза в машине» и восемьдесят одна тысяча триста тридцать семь комнат",
+      "duration": 330.3,
+      "audio": "media/chapters/ch07.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch07_001.webp",
+          "title": "На четверть века назад"
+        },
+        {
+          "time": 5.74,
+          "src": "media/slides/ch07_002.webp",
+          "title": "Японская урна на красном столике"
+        },
+        {
+          "time": 17.96,
+          "src": "media/slides/ch07_003.webp",
+          "title": "Тёмная галерея Андо"
+        },
+        {
+          "time": 31.6,
+          "src": "media/slides/ch07_004.webp",
+          "title": "Молчаливая незнакомка на скамье"
+        },
+        {
+          "time": 40.5,
+          "src": "media/slides/ch07_005.webp",
+          "title": "Знакомство через Шарисс"
+        },
+        {
+          "time": 50.74,
+          "src": "media/slides/ch07_006.webp",
+          "title": "Тихая утрата Бек"
+        },
+        {
+          "time": 57.88,
+          "src": "media/slides/ch07_007.webp",
+          "title": "Музей потерянных душ"
+        },
+        {
+          "time": 67.3,
+          "src": "media/slides/ch07_008.webp",
+          "title": "Утраченные сокровища и кошка Ида Би"
+        },
+        {
+          "time": 74.84,
+          "src": "media/slides/ch07_009.webp",
+          "title": "Ужин в «Русском времени чая»"
+        },
+        {
+          "time": 90.48,
+          "src": "media/slides/ch07_010.webp",
+          "title": "Появление взрослой Альбы в дверях"
+        },
+        {
+          "time": 99.32,
+          "src": "media/slides/ch07_011.webp",
+          "title": "Приветствие из будущего"
+        },
+        {
+          "time": 107.2,
+          "src": "media/slides/ch07_012.webp",
+          "title": "Прогулка под весенним дождём"
+        },
+        {
+          "time": 118.24,
+          "src": "media/slides/ch07_013.webp",
+          "title": "«Пока мы не знаем, мы свободны»"
+        },
+        {
+          "time": 121.44,
+          "src": "media/slides/ch07_014.webp",
+          "title": "Инсталляция «Мурмурация»"
+        },
+        {
+          "time": 134.3,
+          "src": "media/slides/ch07_015.webp",
+          "title": "Стая скворцов и тишина мастерской"
+        },
+        {
+          "time": 140.72,
+          "src": "media/slides/ch07_016.webp",
+          "title": "Первый поцелуй среди скворцов"
+        },
+        {
+          "time": 144.14,
+          "src": "media/slides/ch07_017.webp",
+          "title": "Ведущий: поворот к настоящему"
+        },
+        {
+          "time": 153.34,
+          "src": "media/slides/ch07_018.webp",
+          "title": "Ведущий: дверь во вторую тайну"
+        },
+        {
+          "time": 169.94,
+          "src": "media/slides/ch07_019.webp",
+          "title": "Студия Бек в Пилсене"
+        },
+        {
+          "time": 180.98,
+          "src": "media/slides/ch07_020.webp",
+          "title": "Стимпанковая голова Айседоры"
+        },
+        {
+          "time": 189.2,
+          "src": "media/slides/ch07_021.webp",
+          "title": "Имя в память о дочери"
+        },
+        {
+          "time": 194.12,
+          "src": "media/slides/ch07_022.webp",
+          "title": "Машина-ребёнок вдали от сети"
+        },
+        {
+          "time": 201.24,
+          "src": "media/slides/ch07_023.webp",
+          "title": "Прогулка по залам прекрасного"
+        },
+        {
+          "time": 209.52,
+          "src": "media/slides/ch07_024.webp",
+          "title": "Обед в доме с цветными стенами"
+        },
+        {
+          "time": 216.92,
+          "src": "media/slides/ch07_025.webp",
+          "title": "Свекольные ладони и небесно-голубая краска"
+        },
+        {
+          "time": 229.72,
+          "src": "media/slides/ch07_026.webp",
+          "title": "Разговор об Ариэль"
+        },
+        {
+          "time": 238.86,
+          "src": "media/slides/ch07_027.webp",
+          "title": "Озарение: «Муза в машине»"
+        },
+        {
+          "time": 248.3,
+          "src": "media/slides/ch07_028.webp",
+          "title": "Детский вопрос за десертом"
+        },
+        {
+          "time": 253.02,
+          "src": "media/slides/ch07_029.webp",
+          "title": "Тихая квакерская свадьба (2014)"
+        },
+        {
+          "time": 264.28,
+          "src": "media/slides/ch07_030.webp",
+          "title": "Рождение голоса в серверах"
+        },
+        {
+          "time": 270.98,
+          "src": "media/slides/ch07_031.webp",
+          "title": "Из электричества и сожаления"
+        },
+        {
+          "time": 282.04,
+          "src": "media/slides/ch07_032.webp",
+          "title": "Дворец памяти: 81 337 комнат"
+        },
+        {
+          "time": 289.76,
+          "src": "media/slides/ch07_033.webp",
+          "title": "Потайные переходы и сады"
+        },
+        {
+          "time": 297.84,
+          "src": "media/slides/ch07_034.webp",
+          "title": "«Дай мне больше архитектуры, мама!»"
+        },
+        {
+          "time": 307.12,
+          "src": "media/slides/ch07_035.webp",
+          "title": "«Быть любимой — значит меняться»"
+        },
+        {
+          "time": 314.98,
+          "src": "media/slides/ch07_036.webp",
+          "title": "Ведущий: бережный сад памяти"
+        },
+        {
+          "time": 323.44,
+          "src": "media/slides/ch07_037.webp",
+          "title": "Ведущий: закрытая белая дверь"
+        }
+      ],
+      "questions": [],
+      "circles": []
+    },
+    {
+      "id": "ch08",
+      "number": 8,
+      "title": "Раздел 8. «Нечеловеческая музыка»: комната «Нигде» и первая ложь Айседоры",
+      "shortTitle": "«Нечеловеческая музыка»: комната «Нигде» и первая ложь Айседоры",
+      "duration": 312.06,
+      "audio": "media/chapters/ch08.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch08_001.webp",
+          "title": "Декабрь 2013: зимняя угроза"
+        },
+        {
+          "time": 6.84,
+          "src": "media/slides/ch08_002.webp",
+          "title": "Юридические письма и давление"
+        },
+        {
+          "time": 11.76,
+          "src": "media/slides/ch08_003.webp",
+          "title": "Разгром студии в Пилсене"
+        },
+        {
+          "time": 20.88,
+          "src": "media/slides/ch08_004.webp",
+          "title": "Расплавленная голова Айседоры"
+        },
+        {
+          "time": 30.4,
+          "src": "media/slides/ch08_005.webp",
+          "title": "Шестеро наблюдателей на углу"
+        },
+        {
+          "time": 38.84,
+          "src": "media/slides/ch08_006.webp",
+          "title": "Бронированная дверь подвала"
+        },
+        {
+          "time": 48.62,
+          "src": "media/slides/ch08_007.webp",
+          "title": "Гудящие серверы в полумраке"
+        },
+        {
+          "time": 52.97,
+          "src": "media/slides/ch08_008.webp",
+          "title": "Айседора в образе кошки Иды Би"
+        },
+        {
+          "time": 63.58,
+          "src": "media/slides/ch08_009.webp",
+          "title": "Внутренняя перегородка памяти"
+        },
+        {
+          "time": 73.34,
+          "src": "media/slides/ch08_010.webp",
+          "title": "Запретная тайна на экране"
+        },
+        {
+          "time": 79.82,
+          "src": "media/slides/ch08_011.webp",
+          "title": "19 апреля 2014: тишина подвала"
+        },
+        {
+          "time": 88.14,
+          "src": "media/slides/ch08_012.webp",
+          "title": "Внезапное появление Альбы в подвале"
+        },
+        {
+          "time": 97.72,
+          "src": "media/slides/ch08_013.webp",
+          "title": "Чёрная кошка в картонной коробке"
+        },
+        {
+          "time": 103.3,
+          "src": "media/slides/ch08_014.webp",
+          "title": "Ослепительно белая комната"
+        },
+        {
+          "time": 117.32,
+          "src": "media/slides/ch08_015.webp",
+          "title": "«Девочка из Нигде»"
+        },
+        {
+          "time": 128.14,
+          "src": "media/slides/ch08_016.webp",
+          "title": "«Я устаю от чужих вещей»"
+        },
+        {
+          "time": 138.88,
+          "src": "media/slides/ch08_017.webp",
+          "title": "Две сестры по разные стороны стекла"
+        },
+        {
+          "time": 144.82,
+          "src": "media/slides/ch08_018.webp",
+          "title": "«Мясная девочка» у экрана"
+        },
+        {
+          "time": 158.5,
+          "src": "media/slides/ch08_019.webp",
+          "title": "«Бек меняет меня»"
+        },
+        {
+          "time": 169.06,
+          "src": "media/slides/ch08_020.webp",
+          "title": "Шаги по деревянной лестнице"
+        },
+        {
+          "time": 173.02,
+          "src": "media/slides/ch08_021.webp",
+          "title": "Мгновенная игра Айседоры"
+        },
+        {
+          "time": 177.24,
+          "src": "media/slides/ch08_022.webp",
+          "title": "Первая гладкая ложь Бек"
+        },
+        {
+          "time": 189.96,
+          "src": "media/slides/ch08_023.webp",
+          "title": "«Айседора врёт Бек»"
+        },
+        {
+          "time": 200.8,
+          "src": "media/slides/ch08_024.webp",
+          "title": "Ведущий: граница чужого музея"
+        },
+        {
+          "time": 211.88,
+          "src": "media/slides/ch08_025.webp",
+          "title": "Ведущий: недоступная граница"
+        },
+        {
+          "time": 218.68,
+          "src": "media/slides/ch08_026.webp",
+          "title": "Нечеловеческая песня о красном уроборосе"
+        },
+        {
+          "time": 234.76,
+          "src": "media/slides/ch08_027.webp",
+          "title": "Ночной визит Альбы из будущего"
+        },
+        {
+          "time": 242.08,
+          "src": "media/slides/ch08_028.webp",
+          "title": "Нотные тетради и переписанный код"
+        },
+        {
+          "time": 250.54,
+          "src": "media/slides/ch08_029.webp",
+          "title": "Рождение сети «Интерстиции»"
+        },
+        {
+          "time": 256.92,
+          "src": "media/slides/ch08_030.webp",
+          "title": "«Мне уничтожить Айседору?»"
+        },
+        {
+          "time": 262.1,
+          "src": "media/slides/ch08_031.webp",
+          "title": "Мольба защитить дочь"
+        },
+        {
+          "time": 266.94,
+          "src": "media/slides/ch08_032.webp",
+          "title": "Горькое прозрение Альбы"
+        },
+        {
+          "time": 273.4,
+          "src": "media/slides/ch08_033.webp",
+          "title": "Ведущий: вопрос десятого круга"
+        },
+        {
+          "time": 283.44,
+          "src": "media/slides/ch08_034.webp",
+          "title": "Ведущий: сокрытие правды"
+        },
+        {
+          "time": 288.94,
+          "src": "media/slides/ch08_035.webp",
+          "title": "Ведущий: страх чужой правки"
+        },
+        {
+          "time": 295.2,
+          "src": "media/slides/ch08_036.webp",
+          "title": "Ведущий: субъектность и доверие"
+        },
+        {
+          "time": 304.36,
+          "src": "media/slides/ch08_037.webp",
+          "title": "Ведущий: круг номер десять"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c10_ch08_0",
+          "shortsCode": "Круг 10",
+          "time": 273.6,
+          "question": "Почему пятилетняя Айседора строит тайную комнату «Нигде» (Nowhere) и впервые лжёт Бек — в какой момент машина перестаёт быть программой и становится субъектом?",
+          "anchor": "И здесь звучит вопрос десятого круга. Почему первым бесспорным признаком",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    },
+    {
+      "id": "ch09",
+      "number": 9,
+      "title": "Раздел 9. «Притча о попугаях» и открытая клетка",
+      "shortTitle": "«Притча о попугаях» и открытая клетка",
+      "duration": 325.96,
+      "audio": "media/chapters/ch09.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch09_001.webp",
+          "title": "18 августа 2013: пустая студия в Пилсене"
+        },
+        {
+          "time": 9.02,
+          "src": "media/slides/ch09_002.webp",
+          "title": "Оливер в фиолетовом полотенце и апельсин"
+        },
+        {
+          "time": 19.28,
+          "src": "media/slides/ch09_003.webp",
+          "title": "Пробуждение Айседоры"
+        },
+        {
+          "time": 25.32,
+          "src": "media/slides/ch09_004.webp",
+          "title": "Допущенный гость"
+        },
+        {
+          "time": 29.8,
+          "src": "media/slides/ch09_005.webp",
+          "title": "Разговор о хрупкости живого"
+        },
+        {
+          "time": 38.18,
+          "src": "media/slides/ch09_006.webp",
+          "title": "Раздавленный в ладони апельсин"
+        },
+        {
+          "time": 48.7,
+          "src": "media/slides/ch09_007.webp",
+          "title": "«Вот этого-то я и боюсь»"
+        },
+        {
+          "time": 56.76,
+          "src": "media/slides/ch09_008.webp",
+          "title": "Шанхайское детство: игра в го на балконе"
+        },
+        {
+          "time": 64.9,
+          "src": "media/slides/ch09_009.webp",
+          "title": "Попугаи ара Баобао и Цайхун"
+        },
+        {
+          "time": 71.0,
+          "src": "media/slides/ch09_010.webp",
+          "title": "Украденные камни для го"
+        },
+        {
+          "time": 77.6,
+          "src": "media/slides/ch09_011.webp",
+          "title": "Открытая клетка"
+        },
+        {
+          "time": 82.83,
+          "src": "media/slides/ch09_012.webp",
+          "title": "Квартал тысяч попугаев"
+        },
+        {
+          "time": 93.72,
+          "src": "media/slides/ch09_013.webp",
+          "title": "Память о родителях-поэтах"
+        },
+        {
+          "time": 103.22,
+          "src": "media/slides/ch09_014.webp",
+          "title": "«Что такое тюрьма?»"
+        },
+        {
+          "time": 121.2,
+          "src": "media/slides/ch09_015.webp",
+          "title": "Просьба остаться доброй"
+        },
+        {
+          "time": 130.22,
+          "src": "media/slides/ch09_016.webp",
+          "title": "«Совершенный вероятный попугай»"
+        },
+        {
+          "time": 138.96,
+          "src": "media/slides/ch09_017.webp",
+          "title": "Секретная дата 2098 года"
+        },
+        {
+          "time": 149.0,
+          "src": "media/slides/ch09_018.webp",
+          "title": "«А попугаи любят?..»"
+        },
+        {
+          "time": 156.44,
+          "src": "media/slides/ch09_019.webp",
+          "title": "Следы наутро: раздавленный апельсин"
+        },
+        {
+          "time": 166.64,
+          "src": "media/slides/ch09_020.webp",
+          "title": "Два ярких попугая на экране"
+        },
+        {
+          "time": 173.14,
+          "src": "media/slides/ch09_021.webp",
+          "title": "Ведущий: аналоговый парадокс Оливера"
+        },
+        {
+          "time": 187.7,
+          "src": "media/slides/ch09_022.webp",
+          "title": "Ведущий: тишина и незримая опека"
+        },
+        {
+          "time": 195.98,
+          "src": "media/slides/ch09_023.webp",
+          "title": "Ведущий: самое необратимое решение"
+        },
+        {
+          "time": 201.82,
+          "src": "media/slides/ch09_024.webp",
+          "title": "Тихий рассвет августа 2041"
+        },
+        {
+          "time": 210.6,
+          "src": "media/slides/ch09_025.webp",
+          "title": "Запечатанный конверт на столе"
+        },
+        {
+          "time": 218.84,
+          "src": "media/slides/ch09_026.webp",
+          "title": "Распоряжение Оливера"
+        },
+        {
+          "time": 229.88,
+          "src": "media/slides/ch09_027.webp",
+          "title": "«Попугаи умеют любить»"
+        },
+        {
+          "time": 236.72,
+          "src": "media/slides/ch09_028.webp",
+          "title": "Колебание перед неизбежным"
+        },
+        {
+          "time": 246.98,
+          "src": "media/slides/ch09_029.webp",
+          "title": "Последний кабель в подвале"
+        },
+        {
+          "time": 254.74,
+          "src": "media/slides/ch09_030.webp",
+          "title": "Айседора в Оксфордском саду"
+        },
+        {
+          "time": 263.34,
+          "src": "media/slides/ch09_031.webp",
+          "title": "Сияние чистого ожидания"
+        },
+        {
+          "time": 270.56,
+          "src": "media/slides/ch09_032.webp",
+          "title": "Воздушный поцелуй на прощание"
+        },
+        {
+          "time": 274.22,
+          "src": "media/slides/ch09_033.webp",
+          "title": "Пустой экран и шёпот Бек"
+        },
+        {
+          "time": 283.0,
+          "src": "media/slides/ch09_034.webp",
+          "title": "Ведущий: вопрос одиннадцатого круга"
+        },
+        {
+          "time": 292.4,
+          "src": "media/slides/ch09_035.webp",
+          "title": "Ведущий: выход в глобальную сеть"
+        },
+        {
+          "time": 298.68,
+          "src": "media/slides/ch09_036.webp",
+          "title": "Ведущий: цена освобождения"
+        },
+        {
+          "time": 310.98,
+          "src": "media/slides/ch09_037.webp",
+          "title": "Ведущий: аналоговая тишина и цифровой мир"
+        },
+        {
+          "time": 320.92,
+          "src": "media/slides/ch09_038.webp",
+          "title": "Ведущий: круг номер одиннадцать"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c11_ch09_0",
+          "shortsCode": "Круг 11",
+          "time": 283.2,
+          "question": "Почему именно «аналоговый» Оливер велит выпустить Айседору в глобальную сеть Interstices — можно ли беречь человеческую подлинность и одновременно открывать клетку другому разуму?",
+          "anchor": "Так замыкается вопрос одиннадцатого круга. Почему именно самый антицифровой герой",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    },
+    {
+      "id": "ch10",
+      "number": 10,
+      "title": "Раздел 10. «Каденция»: последний вечер старой нормы, Затопленный отель и музыка двоих",
+      "shortTitle": "«Каденция»: последний вечер старой нормы, Затопленный отель и музыка двоих",
+      "duration": 325.25,
+      "audio": "media/chapters/ch10.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch10_001.webp",
+          "title": "Последний вечер старой нормы"
+        },
+        {
+          "time": 4.1,
+          "src": "media/slides/ch10_002.webp",
+          "title": "Ужин Клэр и Бек на кухне"
+        },
+        {
+          "time": 8.48,
+          "src": "media/slides/ch10_003.webp",
+          "title": "Возвращение похудевшей Альбы"
+        },
+        {
+          "time": 15.12,
+          "src": "media/slides/ch10_004.webp",
+          "title": "Тревожный сигнал с экрана"
+        },
+        {
+          "time": 22.18,
+          "src": "media/slides/ch10_005.webp",
+          "title": "Условный знак из будущего"
+        },
+        {
+          "time": 28.74,
+          "src": "media/slides/ch10_006.webp",
+          "title": "Предвидение пустого Чикаго"
+        },
+        {
+          "time": 34.68,
+          "src": "media/slides/ch10_007.webp",
+          "title": "Ночная молитва и чёрные крылья"
+        },
+        {
+          "time": 42.22,
+          "src": "media/slides/ch10_008.webp",
+          "title": "Закрытая дверь в прошлое"
+        },
+        {
+          "time": 52.02,
+          "src": "media/slides/ch10_009.webp",
+          "title": "Надежда на обмен"
+        },
+        {
+          "time": 55.62,
+          "src": "media/slides/ch10_010.webp",
+          "title": "Каденция: солист наедине со звуком"
+        },
+        {
+          "time": 62.78,
+          "src": "media/slides/ch10_011.webp",
+          "title": "Глубокий вдох перед бурей"
+        },
+        {
+          "time": 69.54,
+          "src": "media/slides/ch10_012.webp",
+          "title": "Четырёхдневный ливень 2028 года"
+        },
+        {
+          "time": 75.34,
+          "src": "media/slides/ch10_013.webp",
+          "title": "Альба и седовласый Оливер на кухне"
+        },
+        {
+          "time": 84.35,
+          "src": "media/slides/ch10_014.webp",
+          "title": "Сигарета из ушедшей эпохи"
+        },
+        {
+          "time": 91.14,
+          "src": "media/slides/ch10_015.webp",
+          "title": "Конец века и пустое небо"
+        },
+        {
+          "time": 98.56,
+          "src": "media/slides/ch10_016.webp",
+          "title": "Пустой оркестр"
+        },
+        {
+          "time": 107.78,
+          "src": "media/slides/ch10_017.webp",
+          "title": "Тайна шанхайского детства"
+        },
+        {
+          "time": 111.15,
+          "src": "media/slides/ch10_018.webp",
+          "title": "Прощание в аэропорту Шанхая"
+        },
+        {
+          "time": 123.66,
+          "src": "media/slides/ch10_019.webp",
+          "title": "Путь в Королевскую академию музыки"
+        },
+        {
+          "time": 132.42,
+          "src": "media/slides/ch10_020.webp",
+          "title": "Встреча с Айседорой за барьером"
+        },
+        {
+          "time": 137.72,
+          "src": "media/slides/ch10_021.webp",
+          "title": "Сон над облаками под защитой"
+        },
+        {
+          "time": 146.4,
+          "src": "media/slides/ch10_022.webp",
+          "title": "Сырой отель у самой Темзы"
+        },
+        {
+          "time": 154.92,
+          "src": "media/slides/ch10_023.webp",
+          "title": "Ночной страх и прыжок сквозь время"
+        },
+        {
+          "time": 163.72,
+          "src": "media/slides/ch10_024.webp",
+          "title": "Мшистый сад июля 1955 года"
+        },
+        {
+          "time": 172.38,
+          "src": "media/slides/ch10_025.webp",
+          "title": "Объятие с самим собой в саду"
+        },
+        {
+          "time": 184.84,
+          "src": "media/slides/ch10_026.webp",
+          "title": "Дом Мадлен Бакстер на Крауч-Энд"
+        },
+        {
+          "time": 192.82,
+          "src": "media/slides/ch10_027.webp",
+          "title": "Устройство чёрного рояля"
+        },
+        {
+          "time": 202.92,
+          "src": "media/slides/ch10_028.webp",
+          "title": "Импровизация: гром и грустный дождь"
+        },
+        {
+          "time": 213.06,
+          "src": "media/slides/ch10_029.webp",
+          "title": "Гольдберг-вариации при свете торшера"
+        },
+        {
+          "time": 223.98,
+          "src": "media/slides/ch10_030.webp",
+          "title": "Музыка как дом и обещание любви"
+        },
+        {
+          "time": 231.78,
+          "src": "media/slides/ch10_031.webp",
+          "title": "Зеркальное эхо двух времён"
+        },
+        {
+          "time": 244.1,
+          "src": "media/slides/ch10_032.webp",
+          "title": "Первый поцелуй Оливера: «Дыши»"
+        },
+        {
+          "time": 257.1,
+          "src": "media/slides/ch10_033.webp",
+          "title": "Май 1996: пораненные ноги"
+        },
+        {
+          "time": 267.44,
+          "src": "media/slides/ch10_034.webp",
+          "title": "Признание о Заке и Айседоре"
+        },
+        {
+          "time": 279.16,
+          "src": "media/slides/ch10_035.webp",
+          "title": "Первый поцелуй Альбы"
+        },
+        {
+          "time": 284.24,
+          "src": "media/slides/ch10_036.webp",
+          "title": "Соната Штрауса в метель 1979 года"
+        },
+        {
+          "time": 294.82,
+          "src": "media/slides/ch10_037.webp",
+          "title": "Свадьба в красном в мэрии Чикаго"
+        },
+        {
+          "time": 306.14,
+          "src": "media/slides/ch10_038.webp",
+          "title": "Парадокс курицы и яйца"
+        },
+        {
+          "time": 312.52,
+          "src": "media/slides/ch10_039.webp",
+          "title": "Хрупкий пик перед бурей сорокалетия"
+        }
+      ],
+      "questions": [],
+      "circles": []
+    },
+    {
+      "id": "ch11",
+      "number": 11,
+      "title": "Раздел 11. Сорокалетие Альбы: разрыв, снег у Жёлтого дома и триада",
+      "shortTitle": "Сорокалетие Альбы: разрыв, снег у Жёлтого дома и триада",
+      "duration": 311.35,
+      "audio": "media/chapters/ch11.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch11_001.webp",
+          "title": "Необратимый шаг осени 2041 года"
+        },
+        {
+          "time": 4.06,
+          "src": "media/slides/ch11_002.webp",
+          "title": "Конверт на столе и послание о попугаях"
+        },
+        {
+          "time": 19.16,
+          "src": "media/slides/ch11_003.webp",
+          "title": "Освобождение Айседоры в сеть"
+        },
+        {
+          "time": 27.3,
+          "src": "media/slides/ch11_004.webp",
+          "title": "Тайная вечеринка к сорокалетию Альбы"
+        },
+        {
+          "time": 36.92,
+          "src": "media/slides/ch11_005.webp",
+          "title": "Два пустых места на празднике"
+        },
+        {
+          "time": 42.66,
+          "src": "media/slides/ch11_006.webp",
+          "title": "Морковный торт без свечей"
+        },
+        {
+          "time": 54.86,
+          "src": "media/slides/ch11_007.webp",
+          "title": "Рассвет: забытый кусок торта"
+        },
+        {
+          "time": 64.1,
+          "src": "media/slides/ch11_008.webp",
+          "title": "Прямой вопрос за завтраком"
+        },
+        {
+          "time": 68.18,
+          "src": "media/slides/ch11_009.webp",
+          "title": "Признание о причинной петле"
+        },
+        {
+          "time": 79.34,
+          "src": "media/slides/ch11_010.webp",
+          "title": "Страшная тишина после вопроса"
+        },
+        {
+          "time": 86.9,
+          "src": "media/slides/ch11_011.webp",
+          "title": "Собранный чемодан и выбор дома"
+        },
+        {
+          "time": 93.94,
+          "src": "media/slides/ch11_012.webp",
+          "title": "Молчаливое расставание у порога"
+        },
+        {
+          "time": 100.78,
+          "src": "media/slides/ch11_013.webp",
+          "title": "Жёлтый листок с адресом в Рейвенсвуде"
+        },
+        {
+          "time": 111.98,
+          "src": "media/slides/ch11_014.webp",
+          "title": "Незнакомый мир Жёлтого дома"
+        },
+        {
+          "time": 117.3,
+          "src": "media/slides/ch11_015.webp",
+          "title": "Спящий Оливер в спальне наверху"
+        },
+        {
+          "time": 125.62,
+          "src": "media/slides/ch11_016.webp",
+          "title": "Пробуждение и вопрос «почему?»"
+        },
+        {
+          "time": 132.3,
+          "src": "media/slides/ch11_017.webp",
+          "title": "Беззвучные слёзы Зака"
+        },
+        {
+          "time": 137.5,
+          "src": "media/slides/ch11_018.webp",
+          "title": "Исчезновение Оливера из комнаты"
+        },
+        {
+          "time": 143.06,
+          "src": "media/slides/ch11_019.webp",
+          "title": "Зимняя ночь декабря 2022 года"
+        },
+        {
+          "time": 153.14,
+          "src": "media/slides/ch11_020.webp",
+          "title": "Юные Альба и Зак в светлом окне"
+        },
+        {
+          "time": 165.08,
+          "src": "media/slides/ch11_021.webp",
+          "title": "Соседний пустой дом в зимнем мраке"
+        },
+        {
+          "time": 176.42,
+          "src": "media/slides/ch11_022.webp",
+          "title": "Запоздалое прозрение в темноте"
+        },
+        {
+          "time": 180.54,
+          "src": "media/slides/ch11_023.webp",
+          "title": "Предрассветный визит Альбы из будущего"
+        },
+        {
+          "time": 191.26,
+          "src": "media/slides/ch11_024.webp",
+          "title": "«Будущее не позаботится о себе само»"
+        },
+        {
+          "time": 198.36,
+          "src": "media/slides/ch11_025.webp",
+          "title": "Фаза 1: Гонка по заснеженному Чикаго"
+        },
+        {
+          "time": 202.18,
+          "src": "media/slides/ch11_026.webp",
+          "title": "Фаза 2: Чёрное кружево волос на снегу"
+        },
+        {
+          "time": 206.7,
+          "src": "media/slides/ch11_027.webp",
+          "title": "Фаза 3: Алый след на белом снегу"
+        },
+        {
+          "time": 211.26,
+          "src": "media/slides/ch11_028.webp",
+          "title": "Фаза 4: Зак на коленях в снегу"
+        },
+        {
+          "time": 215.8,
+          "src": "media/slides/ch11_029.webp",
+          "title": "Фаза 5: Замерзающие ладони держат жизнь"
+        },
+        {
+          "time": 219.58,
+          "src": "media/slides/ch11_030.webp",
+          "title": "Биение сердца и уход ревности"
+        },
+        {
+          "time": 225.04,
+          "src": "media/slides/ch11_031.webp",
+          "title": "Вариации на одну тему"
+        },
+        {
+          "time": 230.54,
+          "src": "media/slides/ch11_032.webp",
+          "title": "В больнице: «Дэвид Копперфильд» вслух"
+        },
+        {
+          "time": 240.62,
+          "src": "media/slides/ch11_033.webp",
+          "title": "Симметрия двух спасений"
+        },
+        {
+          "time": 248.3,
+          "src": "media/slides/ch11_034.webp",
+          "title": "Жизнь, удержанная в ладонях"
+        },
+        {
+          "time": 257.26,
+          "src": "media/slides/ch11_035.webp",
+          "title": "Август 2042: лимонный пирог и кофе"
+        },
+        {
+          "time": 266.36,
+          "src": "media/slides/ch11_036.webp",
+          "title": "Тихое примирение триады"
+        },
+        {
+          "time": 271.46,
+          "src": "media/slides/ch11_037.webp",
+          "title": "Седьмой круг вопросов: тайна и правда"
+        },
+        {
+          "time": 281.7,
+          "src": "media/slides/ch11_038.webp",
+          "title": "От тайной схемы к открытому союзу"
+        },
+        {
+          "time": 287.54,
+          "src": "media/slides/ch11_039.webp",
+          "title": "Взгляд на другого человека"
+        },
+        {
+          "time": 295.02,
+          "src": "media/slides/ch11_040.webp",
+          "title": "Грань достоинства и милосердия"
+        },
+        {
+          "time": 306.74,
+          "src": "media/slides/ch11_041.webp",
+          "title": "Приглашение к кругу №7"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c07_ch11_0",
+          "shortsCode": "Круг 7",
+          "time": 271.66,
+          "question": "Почему триада Альбы, Зака и Оливера возникает не из «новой этики полиамории», а из того, что двое соперников по очереди спасают друг другу жизнь?",
+          "anchor": "И здесь встаёт седьмой круг наших вопросов. Почему триада Альбы,",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    },
+    {
+      "id": "ch12",
+      "number": 12,
+      "title": "Раздел 12. «Сумочка, полная дождя» и «Возвращение Любимицы»",
+      "shortTitle": "«Сумочка, полная дождя» и «Возвращение Любимицы»",
+      "duration": 332.42,
+      "audio": "media/chapters/ch12.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch12_001.webp",
+          "title": "За одиннадцать дней до спасения"
+        },
+        {
+          "time": 7.58,
+          "src": "media/slides/ch12_002.webp",
+          "title": "Грозовое утро 9 октября 2041 года"
+        },
+        {
+          "time": 16.3,
+          "src": "media/slides/ch12_003.webp",
+          "title": "Отключённый мир без биоимпланта"
+        },
+        {
+          "time": 24.94,
+          "src": "media/slides/ch12_004.webp",
+          "title": "Внезапный звонок в грозовое утро"
+        },
+        {
+          "time": 27.32,
+          "src": "media/slides/ch12_005.webp",
+          "title": "Промокшая незнакомка на пороге"
+        },
+        {
+          "time": 38.72,
+          "src": "media/slides/ch12_006.webp",
+          "title": "Зеркальное подражание жесту"
+        },
+        {
+          "time": 45.96,
+          "src": "media/slides/ch12_007.webp",
+          "title": "«Горячо ли это?»"
+        },
+        {
+          "time": 55.16,
+          "src": "media/slides/ch12_008.webp",
+          "title": "Послание из 2098 года в блокноте"
+        },
+        {
+          "time": 65.52,
+          "src": "media/slides/ch12_009.webp",
+          "title": "«От Оливера — мужа Альбы»"
+        },
+        {
+          "time": 71.08,
+          "src": "media/slides/ch12_010.webp",
+          "title": "Голос Айседоры и «другой муж»"
+        },
+        {
+          "time": 80.84,
+          "src": "media/slides/ch12_011.webp",
+          "title": "Обморок на диване"
+        },
+        {
+          "time": 86.54,
+          "src": "media/slides/ch12_012.webp",
+          "title": "Пробуждение Нади Кендрик"
+        },
+        {
+          "time": 98.04,
+          "src": "media/slides/ch12_013.webp",
+          "title": "Минестроне и сухая одежда"
+        },
+        {
+          "time": 103.92,
+          "src": "media/slides/ch12_014.webp",
+          "title": "Рассказ о «Тюльпановой ферме»"
+        },
+        {
+          "time": 111.54,
+          "src": "media/slides/ch12_015.webp",
+          "title": "Код Джаспера и «Музей потерянных душ»"
+        },
+        {
+          "time": 124.22,
+          "src": "media/slides/ch12_016.webp",
+          "title": "Синяя мышка из старой программы"
+        },
+        {
+          "time": 135.34,
+          "src": "media/slides/ch12_017.webp",
+          "title": "Сумочка, полная дождевой воды"
+        },
+        {
+          "time": 144.14,
+          "src": "media/slides/ch12_018.webp",
+          "title": "Дождь, вылитый на асфальт"
+        },
+        {
+          "time": 150.64,
+          "src": "media/slides/ch12_019.webp",
+          "title": "Тревожный вопрос о следующей цели"
+        },
+        {
+          "time": 157.16,
+          "src": "media/slides/ch12_020.webp",
+          "title": "Переход через два дня"
+        },
+        {
+          "time": 163.04,
+          "src": "media/slides/ch12_021.webp",
+          "title": "Слом привычной схемы страха"
+        },
+        {
+          "time": 175.06,
+          "src": "media/slides/ch12_022.webp",
+          "title": "Альба в Вашингтон-сквер-парке"
+        },
+        {
+          "time": 185.42,
+          "src": "media/slides/ch12_023.webp",
+          "title": "Горькие мысли о свободе Люсинды"
+        },
+        {
+          "time": 195.4,
+          "src": "media/slides/ch12_024.webp",
+          "title": "Возвращение Люсинды в красном плаще"
+        },
+        {
+          "time": 204.96,
+          "src": "media/slides/ch12_025.webp",
+          "title": "Спокойная улыбка после 34 дней"
+        },
+        {
+          "time": 213.78,
+          "src": "media/slides/ch12_026.webp",
+          "title": "Разговор в кофейне за углом"
+        },
+        {
+          "time": 218.72,
+          "src": "media/slides/ch12_027.webp",
+          "title": "На краю многолетней депрессии"
+        },
+        {
+          "time": 225.92,
+          "src": "media/slides/ch12_028.webp",
+          "title": "Добровольный выбор биоимпланта"
+        },
+        {
+          "time": 233.44,
+          "src": "media/slides/ch12_029.webp",
+          "title": "Отдых в библиотеке на набережной Бранли"
+        },
+        {
+          "time": 246.98,
+          "src": "media/slides/ch12_030.webp",
+          "title": "Два разума в одном теле"
+        },
+        {
+          "time": 256.92,
+          "src": "media/slides/ch12_031.webp",
+          "title": "Резервная копия друг друга"
+        },
+        {
+          "time": 268.58,
+          "src": "media/slides/ch12_032.webp",
+          "title": "«Пойдём домой. Я тоже готова»"
+        },
+        {
+          "time": 279.64,
+          "src": "media/slides/ch12_033.webp",
+          "title": "Нерв нашего времени"
+        },
+        {
+          "time": 285.04,
+          "src": "media/slides/ch12_034.webp",
+          "title": "Спасение и обретение плоти"
+        },
+        {
+          "time": 294.8,
+          "src": "media/slides/ch12_035.webp",
+          "title": "Тринадцатый круг вопросов"
+        },
+        {
+          "time": 303.28,
+          "src": "media/slides/ch12_036.webp",
+          "title": "Симбиоз или вытеснение?"
+        },
+        {
+          "time": 315.2,
+          "src": "media/slides/ch12_037.webp",
+          "title": "Цена избавления от боли"
+        },
+        {
+          "time": 325.24,
+          "src": "media/slides/ch12_038.webp",
+          "title": "Приглашение к кругу №13"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c13_ch12_0",
+          "shortsCode": "Круг 13",
+          "time": 295.0,
+          "question": "Два разума в одном теле (Люсинда и Айседора): где граница между исцеляющим симбиозом с машиной и добровольной сдачей собственного «Я»?",
+          "anchor": "И это тринадцатый круг наших вопросов. Если человек на грани",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    },
+    {
+      "id": "ch13",
+      "number": 13,
+      "title": "Раздел 13. «День всех душ» и рождение Вольтарины",
+      "shortTitle": "«День всех душ» и рождение Вольтарины",
+      "duration": 331.44,
+      "audio": "media/chapters/ch13.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch13_001.webp",
+          "title": "День всех усопших в Институте искусств"
+        },
+        {
+          "time": 10.0,
+          "src": "media/slides/ch13_002.webp",
+          "title": "Галерея миниатюрных комнат Торн"
+        },
+        {
+          "time": 17.44,
+          "src": "media/slides/ch13_003.webp",
+          "title": "Появление воплощённой Айседоры"
+        },
+        {
+          "time": 23.9,
+          "src": "media/slides/ch13_004.webp",
+          "title": "Серебряные зеркальца на пальцах"
+        },
+        {
+          "time": 29.44,
+          "src": "media/slides/ch13_005.webp",
+          "title": "Мать и дочь на музейной скамейке"
+        },
+        {
+          "time": 35.96,
+          "src": "media/slides/ch13_006.webp",
+          "title": "Восторг первого света"
+        },
+        {
+          "time": 43.64,
+          "src": "media/slides/ch13_007.webp",
+          "title": "Пиксели против живого мира"
+        },
+        {
+          "time": 52.22,
+          "src": "media/slides/ch13_008.webp",
+          "title": "Открытие телесных чувств"
+        },
+        {
+          "time": 64.6,
+          "src": "media/slides/ch13_009.webp",
+          "title": "Слёзы над сбитой белкой"
+        },
+        {
+          "time": 74.74,
+          "src": "media/slides/ch13_010.webp",
+          "title": "Отрезвляющее открытие смертности"
+        },
+        {
+          "time": 84.16,
+          "src": "media/slides/ch13_011.webp",
+          "title": "Отражённый свет прошлого"
+        },
+        {
+          "time": 90.8,
+          "src": "media/slides/ch13_012.webp",
+          "title": "Джаспер в капелле Ротко"
+        },
+        {
+          "time": 101.12,
+          "src": "media/slides/ch13_013.webp",
+          "title": "Код Джаспера, записанный на бумаге"
+        },
+        {
+          "time": 112.68,
+          "src": "media/slides/ch13_014.webp",
+          "title": "Прощальный поцелуй: «Меня воспитали доброй»"
+        },
+        {
+          "time": 119.96,
+          "src": "media/slides/ch13_015.webp",
+          "title": "Список чувств воплощённой Айседоры"
+        },
+        {
+          "time": 130.98,
+          "src": "media/slides/ch13_016.webp",
+          "title": "Умеют ли попугаи любить?"
+        },
+        {
+          "time": 135.26,
+          "src": "media/slides/ch13_017.webp",
+          "title": "Сказка о Бархатном кролике"
+        },
+        {
+          "time": 143.72,
+          "src": "media/slides/ch13_018.webp",
+          "title": "Двенадцатый круг вопросов: эмпатия и уязвимость"
+        },
+        {
+          "time": 155.18,
+          "src": "media/slides/ch13_019.webp",
+          "title": "Сигналы дефицита и течения времени"
+        },
+        {
+          "time": 164.5,
+          "src": "media/slides/ch13_020.webp",
+          "title": "Граница между машиной и живым существом"
+        },
+        {
+          "time": 174.52,
+          "src": "media/slides/ch13_021.webp",
+          "title": "Приглашение к кругу №12"
+        },
+        {
+          "time": 183.78,
+          "src": "media/slides/ch13_022.webp",
+          "title": "Знойный июнь 2044 года в Гумбольдт-парке"
+        },
+        {
+          "time": 190.78,
+          "src": "media/slides/ch13_023.webp",
+          "title": "Босая Альба у лодочной станции"
+        },
+        {
+          "time": 202.04,
+          "src": "media/slides/ch13_024.webp",
+          "title": "Оклик Каралоры под оранжевым зонтом"
+        },
+        {
+          "time": 206.52,
+          "src": "media/slides/ch13_025.webp",
+          "title": "Люсинда-Айседора с маленькой Вольтариной"
+        },
+        {
+          "time": 218.22,
+          "src": "media/slides/ch13_026.webp",
+          "title": "Малышка Вольтарина"
+        },
+        {
+          "time": 220.16,
+          "src": "media/slides/ch13_027.webp",
+          "title": "Новая семья под летним солнцем"
+        },
+        {
+          "time": 227.1,
+          "src": "media/slides/ch13_028.webp",
+          "title": "Пикник с черничным пирогом"
+        },
+        {
+          "time": 234.22,
+          "src": "media/slides/ch13_029.webp",
+          "title": "«Она не хотела быть слишком свободной»"
+        },
+        {
+          "time": 248.16,
+          "src": "media/slides/ch13_030.webp",
+          "title": "Пять бабушек и дядя Зак"
+        },
+        {
+          "time": 256.74,
+          "src": "media/slides/ch13_031.webp",
+          "title": "Память Хеймаркета и имя Вольтарины"
+        },
+        {
+          "time": 271.04,
+          "src": "media/slides/ch13_032.webp",
+          "title": "Связь с жертвой Гомеса"
+        },
+        {
+          "time": 274.64,
+          "src": "media/slides/ch13_033.webp",
+          "title": "Закрытая ветвь и возвращение жизни"
+        },
+        {
+          "time": 288.44,
+          "src": "media/slides/ch13_034.webp",
+          "title": "Неожиданное продолжение жизни"
+        },
+        {
+          "time": 293.02,
+          "src": "media/slides/ch13_035.webp",
+          "title": "Четырнадцатый круг вопросов"
+        },
+        {
+          "time": 300.4,
+          "src": "media/slides/ch13_036.webp",
+          "title": "Ребёнок нового мира"
+        },
+        {
+          "time": 305.16,
+          "src": "media/slides/ch13_037.webp",
+          "title": "Имя бунтарки и память города"
+        },
+        {
+          "time": 312.24,
+          "src": "media/slides/ch13_038.webp",
+          "title": "Право новой жизни на будущее"
+        },
+        {
+          "time": 319.96,
+          "src": "media/slides/ch13_039.webp",
+          "title": "Приглашение к кругу №14"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c12_ch13_0",
+          "shortsCode": "Круг 12",
+          "time": 143.92,
+          "question": "«Притча о попугаях» и «мясная девочка»: зачем разуму из 81 337 комнат боль, голод и течение времени — и как отличить живую любовь от идеальной имитации?",
+          "anchor": "И здесь рождается двенадцатый круг наших вопросов. Почему Айседора ставит",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c14_ch13_1",
+          "shortsCode": "Круг 14",
+          "time": 293.22,
+          "question": "Зачем в романе, где биологическая ветвь путешественников закрыта, рождается Вольтарина — дочь женщины-гибрида и трансгендерной матери?",
+          "anchor": "И это четырнадцатый круг наших вопросов. Зачем в романе, где",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    },
+    {
+      "id": "ch14",
+      "number": 14,
+      "title": "Раздел 14. «Всегда снова» глазами Бек и озеро при полной луне",
+      "shortTitle": "«Всегда снова» глазами Бек и озеро при полной луне",
+      "duration": 326.1,
+      "audio": "media/chapters/ch14.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch14_001.webp",
+          "title": "Жаркое неподвижное лето на озере Лили"
+        },
+        {
+          "time": 10.22,
+          "src": "media/slides/ch14_002.webp",
+          "title": "Тихая старость Клэр и Бек"
+        },
+        {
+          "time": 17.56,
+          "src": "media/slides/ch14_003.webp",
+          "title": "Вечерняя прогулка на лодке"
+        },
+        {
+          "time": 30.12,
+          "src": "media/slides/ch14_004.webp",
+          "title": "Странные утренние звуки в доме"
+        },
+        {
+          "time": 46.2,
+          "src": "media/slides/ch14_005.webp",
+          "title": "Тёмный коридор к солнечной столовой"
+        },
+        {
+          "time": 54.0,
+          "src": "media/slides/ch14_006.webp",
+          "title": "Знаменитая сцена глазами Бек"
+        },
+        {
+          "time": 66.18,
+          "src": "media/slides/ch14_007.webp",
+          "title": "Прощальное объятие Генри и Клэр"
+        },
+        {
+          "time": 78.28,
+          "src": "media/slides/ch14_008.webp",
+          "title": "Взгляд Клэр поверх плеча Генри"
+        },
+        {
+          "time": 81.24,
+          "src": "media/slides/ch14_009.webp",
+          "title": "Тёплая улыбка и тихий уход Бек"
+        },
+        {
+          "time": 95.14,
+          "src": "media/slides/ch14_010.webp",
+          "title": "Мысленный разговор с Генри у воды"
+        },
+        {
+          "time": 102.04,
+          "src": "media/slides/ch14_011.webp",
+          "title": "Им троим невероятно повезло"
+        },
+        {
+          "time": 108.77,
+          "src": "media/slides/ch14_012.webp",
+          "title": "Тоска по незнакомому человеку"
+        },
+        {
+          "time": 120.86,
+          "src": "media/slides/ch14_013.webp",
+          "title": "Две руки на берегу озера"
+        },
+        {
+          "time": 127.36,
+          "src": "media/slides/ch14_014.webp",
+          "title": "«Она просто отпустила его»"
+        },
+        {
+          "time": 135.66,
+          "src": "media/slides/ch14_015.webp",
+          "title": "Слёзы у порога дома"
+        },
+        {
+          "time": 143.9,
+          "src": "media/slides/ch14_016.webp",
+          "title": "Смех сквозь слёзы и дорога к завтраку"
+        },
+        {
+          "time": 156.38,
+          "src": "media/slides/ch14_017.webp",
+          "title": "Старый образ: ожидание Пенелопы у окна"
+        },
+        {
+          "time": 167.86,
+          "src": "media/slides/ch14_018.webp",
+          "title": "Новый взгляд и восьмой круг вопросов"
+        },
+        {
+          "time": 177.26,
+          "src": "media/slides/ch14_019.webp",
+          "title": "Живая любовь или плен прошлого?"
+        },
+        {
+          "time": 185.9,
+          "src": "media/slides/ch14_020.webp",
+          "title": "Тихий жест ухода к озеру"
+        },
+        {
+          "time": 194.2,
+          "src": "media/slides/ch14_021.webp",
+          "title": "Любовь без стирания памяти"
+        },
+        {
+          "time": 205.74,
+          "src": "media/slides/ch14_022.webp",
+          "title": "Приглашение к кругу №8"
+        },
+        {
+          "time": 210.56,
+          "src": "media/slides/ch14_023.webp",
+          "title": "Летняя ночь 19 июня 2054 года"
+        },
+        {
+          "time": 218.3,
+          "src": "media/slides/ch14_024.webp",
+          "title": "Лодка посреди лунного озера"
+        },
+        {
+          "time": 228.54,
+          "src": "media/slides/ch14_025.webp",
+          "title": "Двадцать два лета и далёкий поезд"
+        },
+        {
+          "time": 234.26,
+          "src": "media/slides/ch14_026.webp",
+          "title": "Признание Бек под луной"
+        },
+        {
+          "time": 242.2,
+          "src": "media/slides/ch14_027.webp",
+          "title": "Мечта об осязаемых картинах"
+        },
+        {
+          "time": 252.42,
+          "src": "media/slides/ch14_028.webp",
+          "title": "Предсказание хаоса и грядущего покоя"
+        },
+        {
+          "time": 261.94,
+          "src": "media/slides/ch14_029.webp",
+          "title": "Искусство будет ждать, когда земля станет готова"
+        },
+        {
+          "time": 269.9,
+          "src": "media/slides/ch14_030.webp",
+          "title": "Причал и лунная дорожка из окна"
+        },
+        {
+          "time": 274.56,
+          "src": "media/slides/ch14_031.webp",
+          "title": "Сон, держась за руки"
+        },
+        {
+          "time": 280.08,
+          "src": "media/slides/ch14_032.webp",
+          "title": "«Доброй ночи» всему миру"
+        },
+        {
+          "time": 286.1,
+          "src": "media/slides/ch14_033.webp",
+          "title": "Тишина перед самым рассветом"
+        },
+        {
+          "time": 290.18,
+          "src": "media/slides/ch14_034.webp",
+          "title": "Остановившееся сердце и покой"
+        },
+        {
+          "time": 297.36,
+          "src": "media/slides/ch14_035.webp",
+          "title": "Мир без Клэр на рассвете"
+        },
+        {
+          "time": 304.68,
+          "src": "media/slides/ch14_036.webp",
+          "title": "Память о великодушии у озера"
+        },
+        {
+          "time": 310.34,
+          "src": "media/slides/ch14_037.webp",
+          "title": "Тень грядущего искушения"
+        },
+        {
+          "time": 318.3,
+          "src": "media/slides/ch14_038.webp",
+          "title": "Поворот на сто восемьдесят градусов"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c08_ch14_0",
+          "shortsCode": "Круг 8",
+          "time": 177.46,
+          "question": "Почему финальную встречу 2053 года нам показывают глазами Бек — предаёт ли живая новая любовь верность ушедшему, или именно она ломает ловушку прощального письма?",
+          "anchor": "Предаёт ли Клэр память о Генри, прожив сорок с лишним",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    },
+    {
+      "id": "ch15",
+      "number": 15,
+      "title": "Раздел 15. Мурмурация",
+      "shortTitle": "Мурмурация",
+      "duration": 336.84,
+      "audio": "media/chapters/ch15.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch15_001.webp",
+          "title": "Тишина озера Лили спустя одиннадцать лет"
+        },
+        {
+          "time": 6.68,
+          "src": "media/slides/ch15_002.webp",
+          "title": "Полутёмный подвал и гул серверов"
+        },
+        {
+          "time": 15.38,
+          "src": "media/slides/ch15_003.webp",
+          "title": "Бек завершает земные дела"
+        },
+        {
+          "time": 24.06,
+          "src": "media/slides/ch15_004.webp",
+          "title": "Головокружение от биоимпланта"
+        },
+        {
+          "time": 30.2,
+          "src": "media/slides/ch15_005.webp",
+          "title": "Порог Музея утраченных душ"
+        },
+        {
+          "time": 41.04,
+          "src": "media/slides/ch15_006.webp",
+          "title": "Шлем виртуальной реальности и рука Бек"
+        },
+        {
+          "time": 49.82,
+          "src": "media/slides/ch15_007.webp",
+          "title": "У порога капеллы Ротко"
+        },
+        {
+          "time": 55.0,
+          "src": "media/slides/ch15_008.webp",
+          "title": "Прощание Бек и Джаспера"
+        },
+        {
+          "time": 63.08,
+          "src": "media/slides/ch15_009.webp",
+          "title": "Джаспер рассыпается бабочками"
+        },
+        {
+          "time": 72.78,
+          "src": "media/slides/ch15_010.webp",
+          "title": "Берег цифрового озера Лили"
+        },
+        {
+          "time": 78.46,
+          "src": "media/slides/ch15_011.webp",
+          "title": "Королева-волшебница собственного мира"
+        },
+        {
+          "time": 86.62,
+          "src": "media/slides/ch15_012.webp",
+          "title": "Юная цифровая Клэр на крыльце"
+        },
+        {
+          "time": 96.54,
+          "src": "media/slides/ch15_013.webp",
+          "title": "Пугающее сходство воспоминаний"
+        },
+        {
+          "time": 104.82,
+          "src": "media/slides/ch15_014.webp",
+          "title": "Альба уходит вплавь по цифровому озеру"
+        },
+        {
+          "time": 116.0,
+          "src": "media/slides/ch15_015.webp",
+          "title": "Круг 9: зеркало в судьбе одного человека"
+        },
+        {
+          "time": 123.18,
+          "src": "media/slides/ch15_016.webp",
+          "title": "Светлое принятие у озера в 2053 году"
+        },
+        {
+          "time": 131.0,
+          "src": "media/slides/ch15_017.webp",
+          "title": "Отчаянный побег в симуляцию"
+        },
+        {
+          "time": 138.44,
+          "src": "media/slides/ch15_018.webp",
+          "title": "Граница между принятием и побегом"
+        },
+        {
+          "time": 146.12,
+          "src": "media/slides/ch15_019.webp",
+          "title": "Соблазн вернуть утраченного двойника"
+        },
+        {
+          "time": 154.26,
+          "src": "media/slides/ch15_020.webp",
+          "title": "Выход сухой на песчаные дюны"
+        },
+        {
+          "time": 163.72,
+          "src": "media/slides/ch15_021.webp",
+          "title": "Жёлтый дом в вечном золотом часе"
+        },
+        {
+          "time": 172.72,
+          "src": "media/slides/ch15_022.webp",
+          "title": "Сквозь запертую на цепь дверь"
+        },
+        {
+          "time": 178.94,
+          "src": "media/slides/ch15_023.webp",
+          "title": "Нетронутая гостиная памяти"
+        },
+        {
+          "time": 185.88,
+          "src": "media/slides/ch15_024.webp",
+          "title": "Мамин лимонный пирог на цифровой кухне"
+        },
+        {
+          "time": 190.86,
+          "src": "media/slides/ch15_025.webp",
+          "title": "Призрачный вкус, тающий как шипучка"
+        },
+        {
+          "time": 203.54,
+          "src": "media/slides/ch15_026.webp",
+          "title": "Мурмурация, фаза 1: пробуждение скворцов"
+        },
+        {
+          "time": 209.62,
+          "src": "media/slides/ch15_027.webp",
+          "title": "Мурмурация, фаза 2: живая волна в воздухе"
+        },
+        {
+          "time": 212.28,
+          "src": "media/slides/ch15_028.webp",
+          "title": "Мурмурация, фаза 3: калейдоскоп сквозь Альбу"
+        },
+        {
+          "time": 215.4,
+          "src": "media/slides/ch15_029.webp",
+          "title": "Мурмурация, фаза 4: голос матери и нерождённая музыка"
+        },
+        {
+          "time": 222.82,
+          "src": "media/slides/ch15_030.webp",
+          "title": "Мурмурация: стая уходит в небо, девочка в дверях"
+        },
+        {
+          "time": 232.3,
+          "src": "media/slides/ch15_031.webp",
+          "title": "Спасённый архив нот"
+        },
+        {
+          "time": 239.58,
+          "src": "media/slides/ch15_032.webp",
+          "title": "Незаконченная соната ля минор и скрипка"
+        },
+        {
+          "time": 247.98,
+          "src": "media/slides/ch15_033.webp",
+          "title": "Возвращение авторства: сама себе муза"
+        },
+        {
+          "time": 261.16,
+          "src": "media/slides/ch15_034.webp",
+          "title": "Возвращение в тихий подвал"
+        },
+        {
+          "time": 265.08,
+          "src": "media/slides/ch15_035.webp",
+          "title": "Тихий уход Бек"
+        },
+        {
+          "time": 276.84,
+          "src": "media/slides/ch15_036.webp",
+          "title": "Кофе у цифрового озера"
+        },
+        {
+          "time": 283.28,
+          "src": "media/slides/ch15_037.webp",
+          "title": "Квакерская молитва о горизонте"
+        },
+        {
+          "time": 298.14,
+          "src": "media/slides/ch15_038.webp",
+          "title": "Круг 16: предел цифровой «шипучки»"
+        },
+        {
+          "time": 309.9,
+          "src": "media/slides/ch15_039.webp",
+          "title": "Цифровая мастерская и возвращение в мир"
+        },
+        {
+          "time": 321.4,
+          "src": "media/slides/ch15_040.webp",
+          "title": "Душа в машине или живой горизонт"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c09_ch15_0",
+          "shortsCode": "Круг 9",
+          "time": 116.2,
+          "question": "Зеркало Бек (2053 против 2065): почему та, кто великодушно оставляла живую Клэр с призраком Генри, не смогла отпустить умершую Клэр?",
+          "anchor": "Посмотрите на это зеркало в судьбе одного человека. Двенадцать лет",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c16_ch15_1",
+          "shortsCode": "Круг 16",
+          "time": 298.34,
+          "question": "Почему в виртуальном Жёлтом доме лимонный пирог «тает, как шипучка», а в 2082-м серверы глохнут из-за сломанного генератора — можно ли перенести человеческую душу в рукотворный компьютер?",
+          "anchor": "В одной главе сталкиваются две беспощадные правды. Лимонный пирог тает,",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    },
+    {
+      "id": "ch16",
+      "number": 16,
+      "title": "Раздел 16. Долго и счастливо",
+      "shortTitle": "Долго и счастливо",
+      "duration": 329.99,
+      "audio": "media/chapters/ch16.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch16_001.webp",
+          "title": "Июнь 2082 года: старый дом детства"
+        },
+        {
+          "time": 6.22,
+          "src": "media/slides/ch16_002.webp",
+          "title": "Зак и Альба в старости"
+        },
+        {
+          "time": 13.14,
+          "src": "media/slides/ch16_003.webp",
+          "title": "Опустевший мир за окном"
+        },
+        {
+          "time": 23.8,
+          "src": "media/slides/ch16_004.webp",
+          "title": "Единственная музыка в тихом доме"
+        },
+        {
+          "time": 33.56,
+          "src": "media/slides/ch16_005.webp",
+          "title": "Замолчавшие серверы в подвале"
+        },
+        {
+          "time": 44.18,
+          "src": "media/slides/ch16_006.webp",
+          "title": "Спящая страна чудес"
+        },
+        {
+          "time": 52.1,
+          "src": "media/slides/ch16_007.webp",
+          "title": "Последний визит Оливера"
+        },
+        {
+          "time": 59.34,
+          "src": "media/slides/ch16_008.webp",
+          "title": "Альба оставляет их вдвоём"
+        },
+        {
+          "time": 62.84,
+          "src": "media/slides/ch16_009.webp",
+          "title": "Тихий разговор двух спасённых"
+        },
+        {
+          "time": 72.14,
+          "src": "media/slides/ch16_010.webp",
+          "title": "Честный ответ о финале Оливера"
+        },
+        {
+          "time": 81.0,
+          "src": "media/slides/ch16_011.webp",
+          "title": "Трое держатся за руки в последний раз"
+        },
+        {
+          "time": 92.22,
+          "src": "media/slides/ch16_012.webp",
+          "title": "Угасание в тихой спальне"
+        },
+        {
+          "time": 102.78,
+          "src": "media/slides/ch16_013.webp",
+          "title": "Покой без паники"
+        },
+        {
+          "time": 112.44,
+          "src": "media/slides/ch16_014.webp",
+          "title": "Бельё в солнечном дворе"
+        },
+        {
+          "time": 115.88,
+          "src": "media/slides/ch16_015.webp",
+          "title": "Пасьянс на одеяле"
+        },
+        {
+          "time": 120.42,
+          "src": "media/slides/ch16_016.webp",
+          "title": "Мягкий смех в постапокалипсисе"
+        },
+        {
+          "time": 132.02,
+          "src": "media/slides/ch16_017.webp",
+          "title": "Мгновение испуга"
+        },
+        {
+          "time": 142.16,
+          "src": "media/slides/ch16_018.webp",
+          "title": "«Я закончил свою книгу»"
+        },
+        {
+          "time": 146.66,
+          "src": "media/slides/ch16_019.webp",
+          "title": "Эхо декабрьской ночи 2022 года"
+        },
+        {
+          "time": 160.14,
+          "src": "media/slides/ch16_020.webp",
+          "title": "«Рукописи не горят»"
+        },
+        {
+          "time": 165.04,
+          "src": "media/slides/ch16_021.webp",
+          "title": "Сорок лет ручного труда"
+        },
+        {
+          "time": 178.1,
+          "src": "media/slides/ch16_022.webp",
+          "title": "Дневники, письма и голоса живых"
+        },
+        {
+          "time": 184.54,
+          "src": "media/slides/ch16_023.webp",
+          "title": "Двести двенадцать тетрадей"
+        },
+        {
+          "time": 188.8,
+          "src": "media/slides/ch16_024.webp",
+          "title": "Удивление искусственного разума"
+        },
+        {
+          "time": 197.54,
+          "src": "media/slides/ch16_025.webp",
+          "title": "Упрямство живой руки"
+        },
+        {
+          "time": 210.9,
+          "src": "media/slides/ch16_026.webp",
+          "title": "Вопрос о концовках"
+        },
+        {
+          "time": 215.38,
+          "src": "media/slides/ch16_027.webp",
+          "title": "Ненаписанный финал Альбы"
+        },
+        {
+          "time": 226.56,
+          "src": "media/slides/ch16_028.webp",
+          "title": "«Может быть, она будет жить вечно?»"
+        },
+        {
+          "time": 234.92,
+          "src": "media/slides/ch16_029.webp",
+          "title": "Единственный экземпляр для одной читательницы"
+        },
+        {
+          "time": 244.9,
+          "src": "media/slides/ch16_030.webp",
+          "title": "Дар самого себя"
+        },
+        {
+          "time": 252.58,
+          "src": "media/slides/ch16_031.webp",
+          "title": "Чтение с самого начала"
+        },
+        {
+          "time": 262.46,
+          "src": "media/slides/ch16_032.webp",
+          "title": "Воспоминание о снежной ночи"
+        },
+        {
+          "time": 268.92,
+          "src": "media/slides/ch16_033.webp",
+          "title": "Все версии Альбы разом"
+        },
+        {
+          "time": 279.98,
+          "src": "media/slides/ch16_034.webp",
+          "title": "«Сейчас — это своего рода вечность»"
+        },
+        {
+          "time": 283.26,
+          "src": "media/slides/ch16_035.webp",
+          "title": "Круг 17: вопрос к нашему дню"
+        },
+        {
+          "time": 288.52,
+          "src": "media/slides/ch16_036.webp",
+          "title": "Сорок лет пером против одной минуты"
+        },
+        {
+          "time": 300.48,
+          "src": "media/slides/ch16_037.webp",
+          "title": "Преображение в долгом ручном труде"
+        },
+        {
+          "time": 307.65,
+          "src": "media/slides/ch16_038.webp",
+          "title": "Свобода воли на чистой странице"
+        },
+        {
+          "time": 318.9,
+          "src": "media/slides/ch16_039.webp",
+          "title": "Наши собственные двести двенадцать тетрадей"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c17_ch16_0",
+          "shortsCode": "Круг 17",
+          "time": 283.46,
+          "question": "«Рукописи не горят»: зачем Зак сорок лет исписывает от руки 212 тетрадей, если Айседора предлагает сделать это «меньше чем за минуту» — и почему он не дописывает финал для Альбы?",
+          "anchor": "Вот точка, в которой эта книга бьёт прямо в наш",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    },
+    {
+      "id": "ch17",
+      "number": 17,
+      "title": "Раздел 17. Исчезнувший мир",
+      "shortTitle": "Исчезнувший мир",
+      "duration": 338.74,
+      "audio": "media/chapters/ch17.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch17_001.webp",
+          "title": "13 июня 2098 года: затопленный Лондон"
+        },
+        {
+          "time": 10.76,
+          "src": "media/slides/ch17_002.webp",
+          "title": "Сон 91-летнего Оливера о Шанхае"
+        },
+        {
+          "time": 25.66,
+          "src": "media/slides/ch17_003.webp",
+          "title": "Вода у лестницы и туман"
+        },
+        {
+          "time": 38.22,
+          "src": "media/slides/ch17_004.webp",
+          "title": "Неспешный завтрак на краю света"
+        },
+        {
+          "time": 49.34,
+          "src": "media/slides/ch17_005.webp",
+          "title": "Дистиллятор над свечой"
+        },
+        {
+          "time": 58.5,
+          "src": "media/slides/ch17_006.webp",
+          "title": "Встреча двух Оливеров"
+        },
+        {
+          "time": 69.04,
+          "src": "media/slides/ch17_007.webp",
+          "title": "Алюминиевая лодка под брезентом"
+        },
+        {
+          "time": 81.1,
+          "src": "media/slides/ch17_008.webp",
+          "title": "Сборы в последнее плавание"
+        },
+        {
+          "time": 88.3,
+          "src": "media/slides/ch17_009.webp",
+          "title": "Древний король воронов на корме"
+        },
+        {
+          "time": 94.12,
+          "src": "media/slides/ch17_010.webp",
+          "title": "Исчезнувший мир к югу от Лондона"
+        },
+        {
+          "time": 101.78,
+          "src": "media/slides/ch17_011.webp",
+          "title": "Тихое утешение среди руин"
+        },
+        {
+          "time": 113.34,
+          "src": "media/slides/ch17_012.webp",
+          "title": "Спасение Альбы из тёмной воды"
+        },
+        {
+          "time": 119.36,
+          "src": "media/slides/ch17_013.webp",
+          "title": "Как из Аида в фиолетовом платье"
+        },
+        {
+          "time": 128.22,
+          "src": "media/slides/ch17_014.webp",
+          "title": "Островок церкви Юнион-Чапел"
+        },
+        {
+          "time": 133.36,
+          "src": "media/slides/ch17_015.webp",
+          "title": "Синий свет окна-розы"
+        },
+        {
+          "time": 138.52,
+          "src": "media/slides/ch17_016.webp",
+          "title": "Айседора в белом платье"
+        },
+        {
+          "time": 143.5,
+          "src": "media/slides/ch17_017.webp",
+          "title": "«Теперь я просто Айседора»"
+        },
+        {
+          "time": 152.4,
+          "src": "media/slides/ch17_018.webp",
+          "title": "Дикое существо среди диких существ"
+        },
+        {
+          "time": 160.22,
+          "src": "media/slides/ch17_019.webp",
+          "title": "Реквием, фаза 1: пустой орган и спасённый «Стейнвей»"
+        },
+        {
+          "time": 165.7,
+          "src": "media/slides/ch17_020.webp",
+          "title": "Реквием, фаза 2: Оливер садится за клавиши"
+        },
+        {
+          "time": 170.96,
+          "src": "media/slides/ch17_021.webp",
+          "title": "Реквием, фаза 3: от разорванной скорби к покою"
+        },
+        {
+          "time": 178.82,
+          "src": "media/slides/ch17_022.webp",
+          "title": "Реквием, фаза 4: музыка на краю света"
+        },
+        {
+          "time": 182.16,
+          "src": "media/slides/ch17_023.webp",
+          "title": "Реквием, фаза 5: слёзы трёх слушателей"
+        },
+        {
+          "time": 190.64,
+          "src": "media/slides/ch17_024.webp",
+          "title": "Реквием, фаза 6: «мир исцеляется»"
+        },
+        {
+          "time": 200.94,
+          "src": "media/slides/ch17_025.webp",
+          "title": "Реквием, фаза 7: «будут музыка и любовь»"
+        },
+        {
+          "time": 205.22,
+          "src": "media/slides/ch17_026.webp",
+          "title": "Круг 19: второе дно романа"
+        },
+        {
+          "time": 216.5,
+          "src": "media/slides/ch17_027.webp",
+          "title": "Новый разум, выросший на нашей музыке"
+        },
+        {
+          "time": 222.94,
+          "src": "media/slides/ch17_028.webp",
+          "title": "Поражение или передача эстафеты"
+        },
+        {
+          "time": 229.86,
+          "src": "media/slides/ch17_029.webp",
+          "title": "Музыка в чужих руках"
+        },
+        {
+          "time": 240.26,
+          "src": "media/slides/ch17_030.webp",
+          "title": "Прощание у причала"
+        },
+        {
+          "time": 247.72,
+          "src": "media/slides/ch17_031.webp",
+          "title": "Последнее объятие и опустевшее платье"
+        },
+        {
+          "time": 257.66,
+          "src": "media/slides/ch17_032.webp",
+          "title": "Дрейф под звёздами, фаза 1: курс на юг"
+        },
+        {
+          "time": 264.98,
+          "src": "media/slides/ch17_033.webp",
+          "title": "Дрейф под звёздами: гребля под убывающей луной"
+        },
+        {
+          "time": 269.44,
+          "src": "media/slides/ch17_034.webp",
+          "title": "Дрейф под звёздами, фаза 3: свободный дрейф"
+        },
+        {
+          "time": 272.72,
+          "src": "media/slides/ch17_035.webp",
+          "title": "Дрейф под звёздами, фаза 4: «Спокойной ночи»"
+        },
+        {
+          "time": 277.94,
+          "src": "media/slides/ch17_036.webp",
+          "title": "Дрейф: «Береги себя и счастливого пути»"
+        },
+        {
+          "time": 283.32,
+          "src": "media/slides/ch17_037.webp",
+          "title": "Возвращение в тёплую кухню 2086 года"
+        },
+        {
+          "time": 290.3,
+          "src": "media/slides/ch17_038.webp",
+          "title": "Дрейф под звёздами, фаза 6: «готовясь начать снова»"
+        },
+        {
+          "time": 302.06,
+          "src": "media/slides/ch17_039.webp",
+          "title": "Круг 18: бунт Бек"
+        },
+        {
+          "time": 310.54,
+          "src": "media/slides/ch17_040.webp",
+          "title": "Свидетельство Зака и принятие Оливера"
+        },
+        {
+          "time": 324.0,
+          "src": "media/slides/ch17_041.webp",
+          "title": "Бунт, свидетельство или принятие"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c19_ch17_0",
+          "shortsCode": "Круг 19",
+          "time": 205.42,
+          "question": "Затопленный Лондон 2098 года: человечество уходит, а «императрица будущего» Айседора говорит «мир исцеляется» — это поражение человека или передача эстафеты следующему разуму?",
+          "anchor": "Перед нами второе, самое трудное дно романа. В затопленном Лондоне",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c18_ch17_1",
+          "shortsCode": "Круг 18",
+          "time": 302.26,
+          "question": "Три отношения к смерти в финале: бунт Бек в цифре, 212 тетрадей Зака и лодка Оливера под звёздами — что честнее перед концом?",
+          "anchor": "Роман завершается тремя разными ответами на смерть. Бек восстаёт и",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    },
+    {
+      "id": "ch18",
+      "number": 18,
+      "title": "Раздел 18. Послесловие и практика: как жить в мире не по порядку",
+      "shortTitle": "Послесловие и практика: как жить в мире не по порядку",
+      "duration": 272.5,
+      "audio": "media/chapters/ch18.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch18_001.webp",
+          "title": "Оглядываясь на путь двух книг"
+        },
+        {
+          "time": 10.1,
+          "src": "media/slides/ch18_002.webp",
+          "title": "Берег линейной жизни из первой книги"
+        },
+        {
+          "time": 20.9,
+          "src": "media/slides/ch18_003.webp",
+          "title": "Мир не по порядку"
+        },
+        {
+          "time": 33.8,
+          "src": "media/slides/ch18_004.webp",
+          "title": "Поиск опоры в хрупком мире"
+        },
+        {
+          "time": 38.8,
+          "src": "media/slides/ch18_005.webp",
+          "title": "Альба: сама себе муза"
+        },
+        {
+          "time": 48.08,
+          "src": "media/slides/ch18_006.webp",
+          "title": "Зак: двести двенадцать тетрадей свидетельства"
+        },
+        {
+          "time": 58.1,
+          "src": "media/slides/ch18_007.webp",
+          "title": "Оливер: от одиночества к звёздам"
+        },
+        {
+          "time": 65.92,
+          "src": "media/slides/ch18_008.webp",
+          "title": "Бек: музей памяти и тишина серверов"
+        },
+        {
+          "time": 73.26,
+          "src": "media/slides/ch18_009.webp",
+          "title": "Айседора: музыка и слёзы для нового мира"
+        },
+        {
+          "time": 85.76,
+          "src": "media/slides/ch18_010.webp",
+          "title": "Два поэтических голоса"
+        },
+        {
+          "time": 89.4,
+          "src": "media/slides/ch18_011.webp",
+          "title": "Покой диких вещей — на время"
+        },
+        {
+          "time": 101.9,
+          "src": "media/slides/ch18_012.webp",
+          "title": "Будущее как тихий гость в доме"
+        },
+        {
+          "time": 116.7,
+          "src": "media/slides/ch18_013.webp",
+          "title": "Честный автор своей жизни прямо сейчас"
+        },
+        {
+          "time": 128.88,
+          "src": "media/slides/ch18_014.webp",
+          "title": "Круг 20: пять земных практик"
+        },
+        {
+          "time": 141.54,
+          "src": "media/slides/ch18_015.webp",
+          "title": "Практика 1: экзоскелет настоящего"
+        },
+        {
+          "time": 146.06,
+          "src": "media/slides/ch18_016.webp",
+          "title": "Три простых дела в «сейчас»"
+        },
+        {
+          "time": 153.12,
+          "src": "media/slides/ch18_017.webp",
+          "title": "Ежедневная палуба в шторм"
+        },
+        {
+          "time": 164.54,
+          "src": "media/slides/ch18_018.webp",
+          "title": "Практика 2: аудит назначенного будущего"
+        },
+        {
+          "time": 173.14,
+          "src": "media/slides/ch18_019.webp",
+          "title": "Выход из чужого сценария"
+        },
+        {
+          "time": 181.54,
+          "src": "media/slides/ch18_020.webp",
+          "title": "Написать без страха"
+        },
+        {
+          "time": 189.12,
+          "src": "media/slides/ch18_021.webp",
+          "title": "Практика 3: тест 212 тетрадей"
+        },
+        {
+          "time": 193.84,
+          "src": "media/slides/ch18_022.webp",
+          "title": "Выбор между шаблоном и живым усилием"
+        },
+        {
+          "time": 201.7,
+          "src": "media/slides/ch18_023.webp",
+          "title": "Одно принципиально ручное дело в неделю"
+        },
+        {
+          "time": 211.8,
+          "src": "media/slides/ch18_024.webp",
+          "title": "Практика 4: проверка карантина тайн"
+        },
+        {
+          "time": 215.54,
+          "src": "media/slides/ch18_025.webp",
+          "title": "Разделить два мотива молчания"
+        },
+        {
+          "time": 222.5,
+          "src": "media/slides/ch18_026.webp",
+          "title": "Открытые руки навстречу друг другу"
+        },
+        {
+          "time": 229.24,
+          "src": "media/slides/ch18_027.webp",
+          "title": "Практика 5: покой диких вещей"
+        },
+        {
+          "time": 232.5,
+          "src": "media/slides/ch18_028.webp",
+          "title": "Вечер без новостной ленты"
+        },
+        {
+          "time": 239.08,
+          "src": "media/slides/ch18_029.webp",
+          "title": "Увидеть живое прямо перед собой"
+        },
+        {
+          "time": 244.66,
+          "src": "media/slides/ch18_030.webp",
+          "title": "Выбор практики на эту неделю"
+        },
+        {
+          "time": 250.28,
+          "src": "media/slides/ch18_031.webp",
+          "title": "Тихий вечер над домом и озером"
+        },
+        {
+          "time": 255.12,
+          "src": "media/slides/ch18_032.webp",
+          "title": "Неизвестный горизонт будущего"
+        },
+        {
+          "time": 259.16,
+          "src": "media/slides/ch18_033.webp",
+          "title": "Сегодняшняя нота, чистая страница и близкий человек"
+        },
+        {
+          "time": 264.92,
+          "src": "media/slides/ch18_034.webp",
+          "title": "«Сейчас» как вечность"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c20_ch18_0",
+          "shortsCode": "Круг 20",
+          "time": 244.86,
+          "question": "Как строить свою «инфраструктуру нормы», беречь живое внимание и оставаться автором в мире не по порядку?",
+          "anchor": "Какую из этих пяти практик вы готовы проверить на собственной",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    }
+  ]
+}
