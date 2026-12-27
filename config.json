@@ -413,10 +413,69 @@
           "time": 87.16,
           "question": "Что держит личность, когда рушится надежда на контроль над собственной «поломкой»?",
           "anchor": "Остановимся здесь. Первая книга оставляла надежду, что следующее поколение, выросшее",
-          "shortSrc": "media/shorts/circle_01.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c01/audio.m4a",
+            "duration": 104.7,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c01/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c01/s01.webp",
+                "depth": "media/short_decks/c01/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 21.84,
+                "src": "media/short_decks/c01/s02.webp",
+                "depth": "media/short_decks/c01/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 33.67,
+                "src": "media/short_decks/c01/s03.webp",
+                "depth": "media/short_decks/c01/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 45.51,
+                "src": "media/short_decks/c01/s04.webp",
+                "depth": "media/short_decks/c01/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 57.35,
+                "src": "media/short_decks/c01/s05.webp",
+                "depth": "media/short_decks/c01/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 69.19,
+                "src": "media/short_decks/c01/s06.webp",
+                "depth": "media/short_decks/c01/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 81.03,
+                "src": "media/short_decks/c01/s07.webp",
+                "depth": "media/short_decks/c01/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 92.86,
+                "src": "media/short_decks/c01/s08.webp",
+                "depth": "media/short_decks/c01/s08_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c02_ch01_1",
@@ -424,10 +483,69 @@
           "time": 170.4,
           "question": "Почему 21-летняя Альба не может прикоснуться к скрипке Гварнери — что происходит с человеком, когда ему заранее «подтвердили» его будущее?",
           "anchor": "Казалось бы, знать наверняка, что ты станешь прекрасным музыкантом —",
-          "shortSrc": "media/shorts/circle_02.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c02/audio.m4a",
+            "duration": 127.64,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c02/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c02/s01.webp",
+                "depth": "media/short_decks/c02/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 24.7,
+                "src": "media/short_decks/c02/s02.webp",
+                "depth": "media/short_decks/c02/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 39.41,
+                "src": "media/short_decks/c02/s03.webp",
+                "depth": "media/short_decks/c02/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 54.12,
+                "src": "media/short_decks/c02/s04.webp",
+                "depth": "media/short_decks/c02/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 68.82,
+                "src": "media/short_decks/c02/s05.webp",
+                "depth": "media/short_decks/c02/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 83.53,
+                "src": "media/short_decks/c02/s06.webp",
+                "depth": "media/short_decks/c02/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 98.23,
+                "src": "media/short_decks/c02/s07.webp",
+                "depth": "media/short_decks/c02/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 112.94,
+                "src": "media/short_decks/c02/s08.webp",
+                "depth": "media/short_decks/c02/s08_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -633,10 +751,69 @@
           "time": 264.7,
           "question": "Почему Альба в 16 лет делает перевязку труб — отказ от «нового вида» Кендрика или зрелое право не передавать боль дальше?",
           "anchor": "Вспомните, какой огромной казалась мечта доктора Кендрика о «новом виде»",
-          "shortSrc": "media/shorts/circle_04.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c04/audio.m4a",
+            "duration": 129.34,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c04/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c04/s01.webp",
+                "depth": "media/short_decks/c04/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 24.92,
+                "src": "media/short_decks/c04/s02.webp",
+                "depth": "media/short_decks/c04/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 39.84,
+                "src": "media/short_decks/c04/s03.webp",
+                "depth": "media/short_decks/c04/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 54.75,
+                "src": "media/short_decks/c04/s04.webp",
+                "depth": "media/short_decks/c04/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 69.67,
+                "src": "media/short_decks/c04/s05.webp",
+                "depth": "media/short_decks/c04/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 84.59,
+                "src": "media/short_decks/c04/s06.webp",
+                "depth": "media/short_decks/c04/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 99.5,
+                "src": "media/short_decks/c04/s07.webp",
+                "depth": "media/short_decks/c04/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 114.42,
+                "src": "media/short_decks/c04/s08.webp",
+                "depth": "media/short_decks/c04/s08_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -852,10 +1029,69 @@
           "time": 294.22,
           "question": "Зачем Альбе Жёлтый дом с 1947 года и музыка как «экзоскелет» — как выстроить инфраструктуру нормы вокруг того, чем ты всё равно не управляешь?",
           "anchor": "Посмотрите, как тонко устроена эта инфраструктура нормы: внутри — музыка,",
-          "shortSrc": "media/shorts/circle_03.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c03/audio.m4a",
+            "duration": 137.93,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c03/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c03/s01.webp",
+                "depth": "media/short_decks/c03/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 25.99,
+                "src": "media/short_decks/c03/s02.webp",
+                "depth": "media/short_decks/c03/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 41.98,
+                "src": "media/short_decks/c03/s03.webp",
+                "depth": "media/short_decks/c03/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 57.97,
+                "src": "media/short_decks/c03/s04.webp",
+                "depth": "media/short_decks/c03/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 73.97,
+                "src": "media/short_decks/c03/s05.webp",
+                "depth": "media/short_decks/c03/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 89.96,
+                "src": "media/short_decks/c03/s06.webp",
+                "depth": "media/short_decks/c03/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 105.95,
+                "src": "media/short_decks/c03/s07.webp",
+                "depth": "media/short_decks/c03/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 121.94,
+                "src": "media/short_decks/c03/s08.webp",
+                "depth": "media/short_decks/c03/s08_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -1071,10 +1307,69 @@
           "time": 281.04,
           "question": "«Я буду звать тебя Пандорой»: где проходит граница между защитой чужой свободы воли и узурпацией права решать, что близким нельзя знать?",
           "anchor": "Государство стирает видео, чтобы удержать мир в «чёрном ящике». Альба",
-          "shortSrc": "media/shorts/circle_05.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c05/audio.m4a",
+            "duration": 120.72,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c05/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c05/s01.webp",
+                "depth": "media/short_decks/c05/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 23.84,
+                "src": "media/short_decks/c05/s02.webp",
+                "depth": "media/short_decks/c05/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 37.68,
+                "src": "media/short_decks/c05/s03.webp",
+                "depth": "media/short_decks/c05/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 51.52,
+                "src": "media/short_decks/c05/s04.webp",
+                "depth": "media/short_decks/c05/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 65.36,
+                "src": "media/short_decks/c05/s05.webp",
+                "depth": "media/short_decks/c05/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 79.2,
+                "src": "media/short_decks/c05/s06.webp",
+                "depth": "media/short_decks/c05/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 93.04,
+                "src": "media/short_decks/c05/s07.webp",
+                "depth": "media/short_decks/c05/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 106.88,
+                "src": "media/short_decks/c05/s08.webp",
+                "depth": "media/short_decks/c05/s08_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -1275,10 +1570,69 @@
           "time": 255.64,
           "question": "Почему, встретив второго путешественника (Оливера), Альба начинает врать Заку «ради собственной защиты» — и можно ли честно жить одновременно в двух временах?",
           "anchor": "Здесь рождается вопрос шестого круга. Почему встреча с единственным существом",
-          "shortSrc": "media/shorts/circle_06.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c06/audio.m4a",
+            "duration": 116.96,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c06/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c06/s01.webp",
+                "depth": "media/short_decks/c06/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 23.37,
+                "src": "media/short_decks/c06/s02.webp",
+                "depth": "media/short_decks/c06/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 36.74,
+                "src": "media/short_decks/c06/s03.webp",
+                "depth": "media/short_decks/c06/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 50.11,
+                "src": "media/short_decks/c06/s04.webp",
+                "depth": "media/short_decks/c06/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 63.48,
+                "src": "media/short_decks/c06/s05.webp",
+                "depth": "media/short_decks/c06/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 76.85,
+                "src": "media/short_decks/c06/s06.webp",
+                "depth": "media/short_decks/c06/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 90.22,
+                "src": "media/short_decks/c06/s07.webp",
+                "depth": "media/short_decks/c06/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 103.59,
+                "src": "media/short_decks/c06/s08.webp",
+                "depth": "media/short_decks/c06/s08_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -1489,10 +1843,63 @@
           "time": 260.98,
           "question": "Хеймаркет и бегство Нади против «Жёлтого дома»: имеет ли художник право на защищённое убежище, когда за окном военное положение и гибнут друзья?",
           "anchor": "Гибель Гомеса обнажает один из самых острых нервов всего романа.",
-          "shortSrc": "media/shorts/circle_15.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c15/audio.m4a",
+            "duration": 143.24,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c15/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c15/s01.webp",
+                "depth": "media/short_decks/c15/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 29.03,
+                "src": "media/short_decks/c15/s02.webp",
+                "depth": "media/short_decks/c15/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 48.07,
+                "src": "media/short_decks/c15/s03.webp",
+                "depth": "media/short_decks/c15/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 67.1,
+                "src": "media/short_decks/c15/s04.webp",
+                "depth": "media/short_decks/c15/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 86.14,
+                "src": "media/short_decks/c15/s05.webp",
+                "depth": "media/short_decks/c15/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 105.17,
+                "src": "media/short_decks/c15/s06.webp",
+                "depth": "media/short_decks/c15/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 124.21,
+                "src": "media/short_decks/c15/s07.webp",
+                "depth": "media/short_decks/c15/s07_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -1895,10 +2302,69 @@
           "time": 273.6,
           "question": "Почему пятилетняя Айседора строит тайную комнату «Нигде» (Nowhere) и впервые лжёт Бек — в какой момент машина перестаёт быть программой и становится субъектом?",
           "anchor": "И здесь звучит вопрос десятого круга. Почему первым бесспорным признаком",
-          "shortSrc": "media/shorts/circle_10.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c10/audio.m4a",
+            "duration": 129.24,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c10/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c10/s01.webp",
+                "depth": "media/short_decks/c10/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 24.91,
+                "src": "media/short_decks/c10/s02.webp",
+                "depth": "media/short_decks/c10/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 39.81,
+                "src": "media/short_decks/c10/s03.webp",
+                "depth": "media/short_decks/c10/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 54.72,
+                "src": "media/short_decks/c10/s04.webp",
+                "depth": "media/short_decks/c10/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 69.62,
+                "src": "media/short_decks/c10/s05.webp",
+                "depth": "media/short_decks/c10/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 84.53,
+                "src": "media/short_decks/c10/s06.webp",
+                "depth": "media/short_decks/c10/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 99.43,
+                "src": "media/short_decks/c10/s07.webp",
+                "depth": "media/short_decks/c10/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 114.34,
+                "src": "media/short_decks/c10/s08.webp",
+                "depth": "media/short_decks/c10/s08_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -2109,10 +2575,63 @@
           "time": 283.2,
           "question": "Почему именно «аналоговый» Оливер велит выпустить Айседору в глобальную сеть Interstices — можно ли беречь человеческую подлинность и одновременно открывать клетку другому разуму?",
           "anchor": "Так замыкается вопрос одиннадцатого круга. Почему именно самый антицифровой герой",
-          "shortSrc": "media/shorts/circle_11.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c11/audio.m4a",
+            "duration": 121.53,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c11/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c11/s01.webp",
+                "depth": "media/short_decks/c11/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 25.93,
+                "src": "media/short_decks/c11/s02.webp",
+                "depth": "media/short_decks/c11/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 41.87,
+                "src": "media/short_decks/c11/s03.webp",
+                "depth": "media/short_decks/c11/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 57.8,
+                "src": "media/short_decks/c11/s04.webp",
+                "depth": "media/short_decks/c11/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 73.73,
+                "src": "media/short_decks/c11/s05.webp",
+                "depth": "media/short_decks/c11/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 89.66,
+                "src": "media/short_decks/c11/s06.webp",
+                "depth": "media/short_decks/c11/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 105.6,
+                "src": "media/short_decks/c11/s07.webp",
+                "depth": "media/short_decks/c11/s07_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -2545,10 +3064,75 @@
           "time": 271.66,
           "question": "Почему триада Альбы, Зака и Оливера возникает не из «новой этики полиамории», а из того, что двое соперников по очереди спасают друг другу жизнь?",
           "anchor": "И здесь встаёт седьмой круг наших вопросов. Почему триада Альбы,",
-          "shortSrc": "media/shorts/circle_07.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c07/audio.m4a",
+            "duration": 112.2,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c07/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c07/s01.webp",
+                "depth": "media/short_decks/c07/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 21.36,
+                "src": "media/short_decks/c07/s02.webp",
+                "depth": "media/short_decks/c07/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 32.71,
+                "src": "media/short_decks/c07/s03.webp",
+                "depth": "media/short_decks/c07/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 44.07,
+                "src": "media/short_decks/c07/s04.webp",
+                "depth": "media/short_decks/c07/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 55.42,
+                "src": "media/short_decks/c07/s05.webp",
+                "depth": "media/short_decks/c07/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 66.78,
+                "src": "media/short_decks/c07/s06.webp",
+                "depth": "media/short_decks/c07/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 78.13,
+                "src": "media/short_decks/c07/s07.webp",
+                "depth": "media/short_decks/c07/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 89.49,
+                "src": "media/short_decks/c07/s08.webp",
+                "depth": "media/short_decks/c07/s08_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 100.84,
+                "src": "media/short_decks/c07/s09.webp",
+                "depth": "media/short_decks/c07/s09_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -2759,10 +3343,69 @@
           "time": 295.0,
           "question": "Два разума в одном теле (Люсинда и Айседора): где граница между исцеляющим симбиозом с машиной и добровольной сдачей собственного «Я»?",
           "anchor": "И это тринадцатый круг наших вопросов. Если человек на грани",
-          "shortSrc": "media/shorts/circle_13.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c13/audio.m4a",
+            "duration": 124.88,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c13/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c13/s01.webp",
+                "depth": "media/short_decks/c13/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 24.36,
+                "src": "media/short_decks/c13/s02.webp",
+                "depth": "media/short_decks/c13/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 38.72,
+                "src": "media/short_decks/c13/s03.webp",
+                "depth": "media/short_decks/c13/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 53.08,
+                "src": "media/short_decks/c13/s04.webp",
+                "depth": "media/short_decks/c13/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 67.44,
+                "src": "media/short_decks/c13/s05.webp",
+                "depth": "media/short_decks/c13/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 81.8,
+                "src": "media/short_decks/c13/s06.webp",
+                "depth": "media/short_decks/c13/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 96.16,
+                "src": "media/short_decks/c13/s07.webp",
+                "depth": "media/short_decks/c13/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 110.52,
+                "src": "media/short_decks/c13/s08.webp",
+                "depth": "media/short_decks/c13/s08_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -2978,10 +3621,93 @@
           "time": 143.92,
           "question": "«Притча о попугаях» и «мясная девочка»: зачем разуму из 81 337 комнат боль, голод и течение времени — и как отличить живую любовь от идеальной имитации?",
           "anchor": "И здесь рождается двенадцатый круг наших вопросов. Почему Айседора ставит",
-          "shortSrc": "media/shorts/circle_12.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c12/audio.m4a",
+            "duration": 127.9,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c12/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c12/s01.webp",
+                "depth": "media/short_decks/c12/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 19.83,
+                "src": "media/short_decks/c12/s02.webp",
+                "depth": "media/short_decks/c12/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 29.65,
+                "src": "media/short_decks/c12/s03.webp",
+                "depth": "media/short_decks/c12/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 39.48,
+                "src": "media/short_decks/c12/s04.webp",
+                "depth": "media/short_decks/c12/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 49.3,
+                "src": "media/short_decks/c12/s05.webp",
+                "depth": "media/short_decks/c12/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 59.13,
+                "src": "media/short_decks/c12/s06.webp",
+                "depth": "media/short_decks/c12/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 68.95,
+                "src": "media/short_decks/c12/s07.webp",
+                "depth": "media/short_decks/c12/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 78.78,
+                "src": "media/short_decks/c12/s08.webp",
+                "depth": "media/short_decks/c12/s08_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 88.6,
+                "src": "media/short_decks/c12/s09.webp",
+                "depth": "media/short_decks/c12/s09_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 98.43,
+                "src": "media/short_decks/c12/s10.webp",
+                "depth": "media/short_decks/c12/s10_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 108.25,
+                "src": "media/short_decks/c12/s11.webp",
+                "depth": "media/short_decks/c12/s11_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 118.08,
+                "src": "media/short_decks/c12/s12.webp",
+                "depth": "media/short_decks/c12/s12_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c14_ch13_1",
@@ -2989,10 +3715,75 @@
           "time": 293.22,
           "question": "Зачем в романе, где биологическая ветвь путешественников закрыта, рождается Вольтарина — дочь женщины-гибрида и трансгендерной матери?",
           "anchor": "И это четырнадцатый круг наших вопросов. Зачем в романе, где",
-          "shortSrc": "media/shorts/circle_14.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c14/audio.m4a",
+            "duration": 119.1,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c14/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c14/s01.webp",
+                "depth": "media/short_decks/c14/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 22.12,
+                "src": "media/short_decks/c14/s02.webp",
+                "depth": "media/short_decks/c14/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 34.24,
+                "src": "media/short_decks/c14/s03.webp",
+                "depth": "media/short_decks/c14/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 46.37,
+                "src": "media/short_decks/c14/s04.webp",
+                "depth": "media/short_decks/c14/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 58.49,
+                "src": "media/short_decks/c14/s05.webp",
+                "depth": "media/short_decks/c14/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 70.61,
+                "src": "media/short_decks/c14/s06.webp",
+                "depth": "media/short_decks/c14/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 82.73,
+                "src": "media/short_decks/c14/s07.webp",
+                "depth": "media/short_decks/c14/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 94.86,
+                "src": "media/short_decks/c14/s08.webp",
+                "depth": "media/short_decks/c14/s08_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 106.98,
+                "src": "media/short_decks/c14/s09.webp",
+                "depth": "media/short_decks/c14/s09_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -3203,10 +3994,75 @@
           "time": 177.46,
           "question": "Почему финальную встречу 2053 года нам показывают глазами Бек — предаёт ли живая новая любовь верность ушедшему, или именно она ломает ловушку прощального письма?",
           "anchor": "Предаёт ли Клэр память о Генри, прожив сорок с лишним",
-          "shortSrc": "media/shorts/circle_08.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c08/audio.m4a",
+            "duration": 117.68,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c08/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c08/s01.webp",
+                "depth": "media/short_decks/c08/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 21.96,
+                "src": "media/short_decks/c08/s02.webp",
+                "depth": "media/short_decks/c08/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 33.93,
+                "src": "media/short_decks/c08/s03.webp",
+                "depth": "media/short_decks/c08/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 45.89,
+                "src": "media/short_decks/c08/s04.webp",
+                "depth": "media/short_decks/c08/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 57.86,
+                "src": "media/short_decks/c08/s05.webp",
+                "depth": "media/short_decks/c08/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 69.82,
+                "src": "media/short_decks/c08/s06.webp",
+                "depth": "media/short_decks/c08/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 81.79,
+                "src": "media/short_decks/c08/s07.webp",
+                "depth": "media/short_decks/c08/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 93.75,
+                "src": "media/short_decks/c08/s08.webp",
+                "depth": "media/short_decks/c08/s08_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 105.72,
+                "src": "media/short_decks/c08/s09.webp",
+                "depth": "media/short_decks/c08/s09_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -3427,10 +4283,69 @@
           "time": 116.2,
           "question": "Зеркало Бек (2053 против 2065): почему та, кто великодушно оставляла живую Клэр с призраком Генри, не смогла отпустить умершую Клэр?",
           "anchor": "Посмотрите на это зеркало в судьбе одного человека. Двенадцать лет",
-          "shortSrc": "media/shorts/circle_09.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c09/audio.m4a",
+            "duration": 117.01,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c09/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c09/s01.webp",
+                "depth": "media/short_decks/c09/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 23.38,
+                "src": "media/short_decks/c09/s02.webp",
+                "depth": "media/short_decks/c09/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 36.75,
+                "src": "media/short_decks/c09/s03.webp",
+                "depth": "media/short_decks/c09/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 50.13,
+                "src": "media/short_decks/c09/s04.webp",
+                "depth": "media/short_decks/c09/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 63.51,
+                "src": "media/short_decks/c09/s05.webp",
+                "depth": "media/short_decks/c09/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 76.88,
+                "src": "media/short_decks/c09/s06.webp",
+                "depth": "media/short_decks/c09/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 90.26,
+                "src": "media/short_decks/c09/s07.webp",
+                "depth": "media/short_decks/c09/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 103.63,
+                "src": "media/short_decks/c09/s08.webp",
+                "depth": "media/short_decks/c09/s08_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c16_ch15_1",
@@ -3438,10 +4353,69 @@
           "time": 298.34,
           "question": "Почему в виртуальном Жёлтом доме лимонный пирог «тает, как шипучка», а в 2082-м серверы глохнут из-за сломанного генератора — можно ли перенести человеческую душу в рукотворный компьютер?",
           "anchor": "В одной главе сталкиваются две беспощадные правды. Лимонный пирог тает,",
-          "shortSrc": "media/shorts/circle_16.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c16/audio.m4a",
+            "duration": 105.53,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c16/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c16/s01.webp",
+                "depth": "media/short_decks/c16/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 21.94,
+                "src": "media/short_decks/c16/s02.webp",
+                "depth": "media/short_decks/c16/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 33.88,
+                "src": "media/short_decks/c16/s03.webp",
+                "depth": "media/short_decks/c16/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 45.82,
+                "src": "media/short_decks/c16/s04.webp",
+                "depth": "media/short_decks/c16/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 57.77,
+                "src": "media/short_decks/c16/s05.webp",
+                "depth": "media/short_decks/c16/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 69.71,
+                "src": "media/short_decks/c16/s06.webp",
+                "depth": "media/short_decks/c16/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 81.65,
+                "src": "media/short_decks/c16/s07.webp",
+                "depth": "media/short_decks/c16/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 93.59,
+                "src": "media/short_decks/c16/s08.webp",
+                "depth": "media/short_decks/c16/s08_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -3657,10 +4631,75 @@
           "time": 283.46,
           "question": "«Рукописи не горят»: зачем Зак сорок лет исписывает от руки 212 тетрадей, если Айседора предлагает сделать это «меньше чем за минуту» — и почему он не дописывает финал для Альбы?",
           "anchor": "Вот точка, в которой эта книга бьёт прямо в наш",
-          "shortSrc": "media/shorts/circle_17.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c17/audio.m4a",
+            "duration": 112.34,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c17/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c17/s01.webp",
+                "depth": "media/short_decks/c17/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 21.37,
+                "src": "media/short_decks/c17/s02.webp",
+                "depth": "media/short_decks/c17/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 32.74,
+                "src": "media/short_decks/c17/s03.webp",
+                "depth": "media/short_decks/c17/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 44.11,
+                "src": "media/short_decks/c17/s04.webp",
+                "depth": "media/short_decks/c17/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 55.48,
+                "src": "media/short_decks/c17/s05.webp",
+                "depth": "media/short_decks/c17/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 66.86,
+                "src": "media/short_decks/c17/s06.webp",
+                "depth": "media/short_decks/c17/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 78.23,
+                "src": "media/short_decks/c17/s07.webp",
+                "depth": "media/short_decks/c17/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 89.6,
+                "src": "media/short_decks/c17/s08.webp",
+                "depth": "media/short_decks/c17/s08_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 100.97,
+                "src": "media/short_decks/c17/s09.webp",
+                "depth": "media/short_decks/c17/s09_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -3886,10 +4925,75 @@
           "time": 205.42,
           "question": "Затопленный Лондон 2098 года: человечество уходит, а «императрица будущего» Айседора говорит «мир исцеляется» — это поражение человека или передача эстафеты следующему разуму?",
           "anchor": "Перед нами второе, самое трудное дно романа. В затопленном Лондоне",
-          "shortSrc": "media/shorts/circle_19.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c19/audio.m4a",
+            "duration": 121.86,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c19/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c19/s01.webp",
+                "depth": "media/short_decks/c19/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 22.43,
+                "src": "media/short_decks/c19/s02.webp",
+                "depth": "media/short_decks/c19/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 34.86,
+                "src": "media/short_decks/c19/s03.webp",
+                "depth": "media/short_decks/c19/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 47.29,
+                "src": "media/short_decks/c19/s04.webp",
+                "depth": "media/short_decks/c19/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 59.72,
+                "src": "media/short_decks/c19/s05.webp",
+                "depth": "media/short_decks/c19/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 72.14,
+                "src": "media/short_decks/c19/s06.webp",
+                "depth": "media/short_decks/c19/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 84.57,
+                "src": "media/short_decks/c19/s07.webp",
+                "depth": "media/short_decks/c19/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 97.0,
+                "src": "media/short_decks/c19/s08.webp",
+                "depth": "media/short_decks/c19/s08_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 109.43,
+                "src": "media/short_decks/c19/s09.webp",
+                "depth": "media/short_decks/c19/s09_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c18_ch17_1",
@@ -3897,10 +5001,69 @@
           "time": 302.26,
           "question": "Три отношения к смерти в финале: бунт Бек в цифре, 212 тетрадей Зака и лодка Оливера под звёздами — что честнее перед концом?",
           "anchor": "Роман завершается тремя разными ответами на смерть. Бек восстаёт и",
-          "shortSrc": "media/shorts/circle_18.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c18/audio.m4a",
+            "duration": 131.38,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c18/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c18/s01.webp",
+                "depth": "media/short_decks/c18/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 25.17,
+                "src": "media/short_decks/c18/s02.webp",
+                "depth": "media/short_decks/c18/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 40.34,
+                "src": "media/short_decks/c18/s03.webp",
+                "depth": "media/short_decks/c18/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 55.52,
+                "src": "media/short_decks/c18/s04.webp",
+                "depth": "media/short_decks/c18/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 70.69,
+                "src": "media/short_decks/c18/s05.webp",
+                "depth": "media/short_decks/c18/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 85.86,
+                "src": "media/short_decks/c18/s06.webp",
+                "depth": "media/short_decks/c18/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 101.03,
+                "src": "media/short_decks/c18/s07.webp",
+                "depth": "media/short_decks/c18/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 116.21,
+                "src": "media/short_decks/c18/s08.webp",
+                "depth": "media/short_decks/c18/s08_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -4091,10 +5254,81 @@
           "time": 244.86,
           "question": "Как строить свою «инфраструктуру нормы», беречь живое внимание и оставаться автором в мире не по порядку?",
           "anchor": "Какую из этих пяти практик вы готовы проверить на собственной",
-          "shortSrc": "media/shorts/circle_20.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c20/audio.m4a",
+            "duration": 142.76,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c20/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c20/s01.webp",
+                "depth": "media/short_decks/c20/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 23.28,
+                "src": "media/short_decks/c20/s02.webp",
+                "depth": "media/short_decks/c20/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 36.55,
+                "src": "media/short_decks/c20/s03.webp",
+                "depth": "media/short_decks/c20/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 49.83,
+                "src": "media/short_decks/c20/s04.webp",
+                "depth": "media/short_decks/c20/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 63.1,
+                "src": "media/short_decks/c20/s05.webp",
+                "depth": "media/short_decks/c20/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 76.38,
+                "src": "media/short_decks/c20/s06.webp",
+                "depth": "media/short_decks/c20/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 89.66,
+                "src": "media/short_decks/c20/s07.webp",
+                "depth": "media/short_decks/c20/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 102.93,
+                "src": "media/short_decks/c20/s08.webp",
+                "depth": "media/short_decks/c20/s08_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 116.21,
+                "src": "media/short_decks/c20/s09.webp",
+                "depth": "media/short_decks/c20/s09_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 129.48,
+                "src": "media/short_decks/c20/s10.webp",
+                "depth": "media/short_decks/c20/s10_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
